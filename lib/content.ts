@@ -15,7 +15,6 @@ export const chrome = s.SiteChromeContent.variants.PkgSiteChrome1;
 
 export const content = {
   homeHero: s.HomeHero.variants.PkgHomeHero1,
-  tape: s.TapeMarquee.variants.PkgTapeMarquee1,
   duo: s.CategoryDuo.variants.PkgCategoryDuo1,
   about: s.About.variants.PkgAbout1,
   stats: s.Stats.variants.PkgStats1,

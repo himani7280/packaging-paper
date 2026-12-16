@@ -9,7 +9,7 @@ export type FieldSpec = {
   options?: string[]; required?: boolean; full?: boolean;
 };
 
-const base = "peer w-full rounded-xl border border-ink/12 bg-white px-5 pb-2.5 pt-6 text-[15px] text-ink outline-none transition focus:border-tang focus:ring-4 focus:ring-tang/20";
+const base = "peer w-full rounded-xl border border-[#13203a]/12 bg-white px-5 pb-2.5 pt-6 text-[15px] text-[#13203a] outline-none transition focus:border-[#dc4a12] focus:ring-4 focus:ring-[#dc4a12]/20";
 
 export function EnvForm({
   fields, submit, errors, redirect = "/thankyou", className = "",
@@ -56,20 +56,20 @@ export function EnvForm({
               ) : (
                 <input {...common} type={f.type ?? "text"} placeholder=" " className={base} />
               )}
-              <label htmlFor={f.name} className={`pointer-events-none absolute left-5 origin-left text-ink/55 transition-all duration-200 ${
+              <label htmlFor={f.name} className={`pointer-events-none absolute left-5 origin-left text-[#13203a]/55 transition-all duration-200 ${
                 f.type === "select" || f.type === "date" || v ? "top-2 text-[11px] font-bold uppercase tracking-wider" : "top-[1.1rem] text-[15px] peer-focus:top-2 peer-focus:text-[11px] peer-focus:font-bold peer-focus:uppercase peer-focus:tracking-wider peer-placeholder-shown:top-[1.1rem]"
-              } ${f.type !== "select" && f.type !== "date" ? "peer-[:not(:placeholder-shown)]:top-2 peer-[:not(:placeholder-shown)]:text-[11px] peer-[:not(:placeholder-shown)]:font-bold peer-[:not(:placeholder-shown)]:uppercase peer-[:not(:placeholder-shown)]:tracking-wider" : ""} ${err ? "!text-tang-dark" : ""}`}>
+              } ${f.type !== "select" && f.type !== "date" ? "peer-[:not(:placeholder-shown)]:top-2 peer-[:not(:placeholder-shown)]:text-[11px] peer-[:not(:placeholder-shown)]:font-bold peer-[:not(:placeholder-shown)]:uppercase peer-[:not(:placeholder-shown)]:tracking-wider" : ""} ${err ? "!text-[#b83b0a]" : ""}`}>
                 {f.label}{f.required && " *"}
               </label>
             </div>
-            {err && <p role="alert" className="mt-1.5 pl-2 text-xs font-semibold text-tang-dark">{err}</p>}
+            {err && <p role="alert" className="mt-1.5 pl-2 text-xs font-semibold text-[#b83b0a]">{err}</p>}
           </div>
         );
       })}
       <div className="sm:col-span-2">
-        <button disabled={busy} className="group inline-flex items-center gap-3 rounded-full bg-ink py-2 pl-7 pr-2 text-sm font-bold text-white transition hover:bg-ink-2 active:scale-[0.97] disabled:opacity-70">
+        <button disabled={busy} className="group inline-flex items-center gap-3 rounded-full bg-[#13203a] py-2 pl-7 pr-2 text-sm font-bold text-white transition hover:bg-[#1d2f55] active:scale-[0.97] disabled:opacity-70">
           {busy ? "Sending…" : submit}
-          <span className="grid h-10 w-10 place-items-center rounded-full bg-tang text-white">{busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <ArrowUpRight className="h-4 w-4 transition-transform group-hover:rotate-45" />}</span>
+          <span className="grid h-10 w-10 place-items-center rounded-full bg-[#dc4a12] text-white">{busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <ArrowUpRight className="h-4 w-4 transition-transform group-hover:rotate-45" />}</span>
         </button>
       </div>
     </form>
