@@ -1,0 +1,4157 @@
+{
+  "Packaging": {
+    "fonts": {
+      "stylesheet": "https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap",
+      "variables": {
+        "--ff-display": "'Montserrat', system-ui, sans-serif",
+        "--ff-body": "'Poppins', system-ui, sans-serif"
+      }
+    },
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Header": "PkgSiteChrome1",
+          "Footer": "PkgSiteChrome1"
+        },
+        "pages": {
+          "home": {
+            "hero": null,
+            "components": [
+              {
+                "key": "HomeHero",
+                "component": "PkgHomeHero1"
+              },
+              {
+                "key": "TapeMarquee",
+                "component": "PkgTapeMarquee1"
+              },
+              {
+                "key": "CategoryDuo",
+                "component": "PkgCategoryDuo1"
+              },
+              {
+                "key": "About",
+                "component": "PkgAbout1"
+              },
+              {
+                "key": "Services",
+                "component": "PkgServices1",
+                "props": {
+                  "limit": 6
+                }
+              },
+              {
+                "key": "Products",
+                "component": "PkgProducts1",
+                "props": {
+                  "featured": true,
+                  "limit": 8
+                }
+              },
+              {
+                "key": "Process",
+                "component": "PkgProcess1"
+              },
+              {
+                "key": "Sustainability",
+                "component": "PkgSustainability1",
+                "props": {
+                  "compact": true
+                }
+              },
+              {
+                "key": "Testimonials",
+                "component": "PkgTestimonials1"
+              },
+              {
+                "key": "Faq",
+                "component": "PkgFaq1",
+                "props": {
+                  "limit": 4
+                }
+              }
+            ]
+          },
+          "aboutus": {
+            "hero": "aboutus",
+            "components": [
+              {
+                "key": "About",
+                "component": "PkgAbout1",
+                "props": {
+                  "page": true
+                }
+              },
+              {
+                "key": "Stats",
+                "component": "PkgStats1"
+              },
+              {
+                "key": "Timeline",
+                "component": "PkgTimeline1"
+              },
+              {
+                "key": "Team",
+                "component": "PkgTeam1",
+                "props": {
+                  "limit": 4
+                }
+              },
+              {
+                "key": "TapeMarquee",
+                "component": "PkgTapeMarquee1"
+              }
+            ]
+          },
+          "MissionVision": {
+            "hero": "MissionVision",
+            "components": [
+              {
+                "key": "Mission",
+                "component": "PkgMission1"
+              },
+              {
+                "key": "Values",
+                "component": "PkgValues1"
+              },
+              {
+                "key": "Timeline",
+                "component": "PkgTimeline1"
+              }
+            ]
+          },
+          "whyChooseUs": {
+            "hero": "whyChooseUs",
+            "components": [
+              {
+                "key": "WhyChoose",
+                "component": "PkgWhyChoose1"
+              },
+              {
+                "key": "Stats",
+                "component": "PkgStats1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "PkgTestimonials1",
+                "props": {
+                  "limit": 3
+                }
+              }
+            ]
+          },
+          "packaging": {
+            "hero": "packaging",
+            "components": [
+              {
+                "key": "Products",
+                "component": "PkgProducts1",
+                "props": {
+                  "category": "Packaging",
+                  "filters": true
+                }
+              },
+              {
+                "key": "Materials",
+                "component": "PkgMaterials1",
+                "props": {
+                  "limit": 4
+                }
+              },
+              {
+                "key": "TapeMarquee",
+                "component": "PkgTapeMarquee1"
+              }
+            ]
+          },
+          "paper": {
+            "hero": "paper",
+            "components": [
+              {
+                "key": "Products",
+                "component": "PkgProducts1",
+                "props": {
+                  "category": "Paper",
+                  "filters": true
+                }
+              },
+              {
+                "key": "Materials",
+                "component": "PkgMaterials1",
+                "props": {
+                  "limit": 4
+                }
+              },
+              {
+                "key": "TapeMarquee",
+                "component": "PkgTapeMarquee1"
+              }
+            ]
+          },
+          "productDetail": {
+            "hero": "productDetail",
+            "components": [
+              {
+                "key": "ProductDetail",
+                "component": "PkgProductDetail1"
+              }
+            ]
+          },
+          "service": {
+            "hero": "service",
+            "components": [
+              {
+                "key": "Services",
+                "component": "PkgServices1"
+              },
+              {
+                "key": "Process",
+                "component": "PkgProcess1"
+              },
+              {
+                "key": "Faq",
+                "component": "PkgFaq1",
+                "props": {
+                  "limit": 4
+                }
+              }
+            ]
+          },
+          "serviceDetail": {
+            "hero": "serviceDetail",
+            "components": [
+              {
+                "key": "ServiceDetail",
+                "component": "PkgServiceDetail1"
+              }
+            ]
+          },
+          "materials": {
+            "hero": "materials",
+            "components": [
+              {
+                "key": "Materials",
+                "component": "PkgMaterials1"
+              },
+              {
+                "key": "Faq",
+                "component": "PkgFaq1",
+                "props": {
+                  "limit": 4
+                }
+              }
+            ]
+          },
+          "industries": {
+            "hero": "industries",
+            "components": [
+              {
+                "key": "Industries",
+                "component": "PkgIndustries1"
+              },
+              {
+                "key": "CaseStudies",
+                "component": "PkgCaseStudies1",
+                "props": {
+                  "limit": 2
+                }
+              }
+            ]
+          },
+          "sustainability": {
+            "hero": "sustainability",
+            "components": [
+              {
+                "key": "Sustainability",
+                "component": "PkgSustainability1"
+              },
+              {
+                "key": "Awards",
+                "component": "PkgAwards1"
+              }
+            ]
+          },
+          "ourProcess": {
+            "hero": "ourProcess",
+            "components": [
+              {
+                "key": "Process",
+                "component": "PkgProcess1",
+                "props": {
+                  "long": true
+                }
+              },
+              {
+                "key": "Faq",
+                "component": "PkgFaq1",
+                "props": {
+                  "limit": 4
+                }
+              }
+            ]
+          },
+          "getQuote": {
+            "hero": "getQuote",
+            "components": [
+              {
+                "key": "QuoteForm",
+                "component": "PkgQuoteForm1"
+              }
+            ]
+          },
+          "sampleKit": {
+            "hero": "sampleKit",
+            "components": [
+              {
+                "key": "SampleKit",
+                "component": "PkgSampleKit1"
+              },
+              {
+                "key": "Materials",
+                "component": "PkgMaterials1",
+                "props": {
+                  "limit": 4
+                }
+              }
+            ]
+          },
+          "caseStudies": {
+            "hero": "caseStudies",
+            "components": [
+              {
+                "key": "CaseStudies",
+                "component": "PkgCaseStudies1"
+              },
+              {
+                "key": "Testimonials",
+                "component": "PkgTestimonials1",
+                "props": {
+                  "limit": 3
+                }
+              }
+            ]
+          },
+          "awards": {
+            "hero": "awards",
+            "components": [
+              {
+                "key": "Awards",
+                "component": "PkgAwards1"
+              }
+            ]
+          },
+          "gallery": {
+            "hero": "gallery",
+            "components": [
+              {
+                "key": "Gallery",
+                "component": "PkgGallery1"
+              }
+            ]
+          },
+          "ourTeam": {
+            "hero": "ourTeam",
+            "components": [
+              {
+                "key": "Team",
+                "component": "PkgTeam1"
+              }
+            ]
+          },
+          "testimonials": {
+            "hero": "testimonials",
+            "components": [
+              {
+                "key": "Testimonials",
+                "component": "PkgTestimonials1",
+                "props": {
+                  "grid": true
+                }
+              }
+            ]
+          },
+          "blog": {
+            "hero": "blog",
+            "components": [
+              {
+                "key": "Blog",
+                "component": "PkgBlog1"
+              }
+            ]
+          },
+          "blogDetail": {
+            "hero": "blogDetail",
+            "components": [
+              {
+                "key": "BlogDetail",
+                "component": "PkgBlogDetail1"
+              }
+            ]
+          },
+          "faqs": {
+            "hero": "faqs",
+            "components": [
+              {
+                "key": "Faq",
+                "component": "PkgFaq1"
+              }
+            ]
+          },
+          "contact": {
+            "hero": "contact",
+            "components": [
+              {
+                "key": "ContactForm",
+                "component": "PkgContactForm1"
+              }
+            ]
+          },
+          "privacyPolicy": {
+            "hero": "privacyPolicy",
+            "components": [
+              {
+                "key": "Privacy",
+                "component": "PkgPrivacy1"
+              }
+            ]
+          },
+          "termsConditions": {
+            "hero": "termsConditions",
+            "components": [
+              {
+                "key": "Terms",
+                "component": "PkgTerms1"
+              }
+            ]
+          },
+          "sitemap2": {
+            "hero": "sitemap2",
+            "components": [
+              {
+                "key": "Sitemap",
+                "component": "PkgSitemap1"
+              }
+            ]
+          },
+          "thankyou": {
+            "hero": "thankyou",
+            "components": [
+              {
+                "key": "ThankYou",
+                "component": "PkgThankYou1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Hero": {
+        "variants": {
+          "PkgHero1": {
+            "aboutus": {
+              "title": "About Us",
+              "subtitle": "Two decades of folding, cutting and printing",
+              "parent": null,
+              "kind": "box-stack",
+              "c1": "#c89a62",
+              "c2": "#ff6a2b"
+            },
+            "MissionVision": {
+              "title": "Mission & Values",
+              "subtitle": "The ideas we pack into every order",
+              "parent": {
+                "label": "About",
+                "href": "/aboutus"
+              },
+              "kind": "gift-box",
+              "c1": "#5b6ee1",
+              "c2": "#ffc83d"
+            },
+            "whyChooseUs": {
+              "title": "Why Choose Us",
+              "subtitle": "Six reasons 120+ brands stay with PackPro",
+              "parent": null,
+              "kind": "mailer",
+              "c1": "#d9b078",
+              "c2": "#13203a"
+            },
+            "packaging": {
+              "title": "Packaging",
+              "subtitle": "Boxes, bags, pouches and labels made to measure",
+              "parent": null,
+              "kind": "shipping-box",
+              "c1": "#c89a62",
+              "c2": "#ff6a2b"
+            },
+            "paper": {
+              "title": "Paper Products",
+              "subtitle": "Kraft, copier, stationery and print",
+              "parent": null,
+              "kind": "paper-roll",
+              "c1": "#c89a62",
+              "c2": "#13203a"
+            },
+            "service": {
+              "title": "Our Services",
+              "subtitle": "From first sketch to final delivery",
+              "parent": null,
+              "kind": "pizza-box",
+              "c1": "#c89a62",
+              "c2": "#e4521a"
+            },
+            "materials": {
+              "title": "Materials Guide",
+              "subtitle": "Board and paper, explained in plain words",
+              "parent": null,
+              "kind": "ream",
+              "c1": "#2fa05a",
+              "c2": "#ffc83d"
+            },
+            "industries": {
+              "title": "Industries",
+              "subtitle": "Packaging that fits how you sell",
+              "parent": null,
+              "kind": "paper-bag",
+              "c1": "#c89a62",
+              "c2": "#2fa05a"
+            },
+            "sustainability": {
+              "title": "Sustainability",
+              "subtitle": "Packaging that goes back to being paper",
+              "parent": null,
+              "kind": "paper-bag",
+              "c1": "#c89a62",
+              "c2": "#2fa05a"
+            },
+            "ourProcess": {
+              "title": "Our Process",
+              "subtitle": "Five steps from brief to doorstep",
+              "parent": {
+                "label": "Services",
+                "href": "/service"
+              },
+              "kind": "carton",
+              "c1": "#7cc7ec",
+              "c2": "#13203a"
+            },
+            "getQuote": {
+              "title": "Get a Quote",
+              "subtitle": "Tell us what you pack, get pricing in 24 hours",
+              "parent": null,
+              "kind": "mailer",
+              "c1": "#d9b078",
+              "c2": "#13203a"
+            },
+            "sampleKit": {
+              "title": "Free Sample Kit",
+              "subtitle": "Hold the board before you buy it",
+              "parent": null,
+              "kind": "folder",
+              "c1": "#2fa05a",
+              "c2": "#ffc83d"
+            },
+            "caseStudies": {
+              "title": "Case Studies",
+              "subtitle": "Packaging projects that moved the needle",
+              "parent": null,
+              "kind": "box-stack",
+              "c1": "#c89a62",
+              "c2": "#ff6a2b"
+            },
+            "awards": {
+              "title": "Awards & Certificates",
+              "subtitle": "The standards we are audited against",
+              "parent": {
+                "label": "About",
+                "href": "/aboutus"
+              },
+              "kind": "stickers",
+              "c1": "#ff6a2b",
+              "c2": "#2fa05a"
+            },
+            "gallery": {
+              "title": "Gallery",
+              "subtitle": "A look at what leaves our plant",
+              "parent": null,
+              "kind": "gift-box",
+              "c1": "#ff9ab5",
+              "c2": "#ffc83d"
+            },
+            "ourTeam": {
+              "title": "Our Team",
+              "subtitle": "The designers, engineers and makers",
+              "parent": {
+                "label": "About",
+                "href": "/aboutus"
+              },
+              "kind": "notebook",
+              "c1": "#13203a",
+              "c2": "#ffc83d"
+            },
+            "testimonials": {
+              "title": "Testimonials",
+              "subtitle": "Kind words from brands we pack for",
+              "parent": null,
+              "kind": "envelope",
+              "c1": "#f0dfc2",
+              "c2": "#ff6a2b"
+            },
+            "blog": {
+              "title": "Blog",
+              "subtitle": "Guides, ideas and packaging know-how",
+              "parent": null,
+              "kind": "folder",
+              "c1": "#ff9ab5",
+              "c2": "#13203a"
+            },
+            "faqs": {
+              "title": "FAQs",
+              "subtitle": "Quick answers about ordering and materials",
+              "parent": null,
+              "kind": "tube",
+              "c1": "#e8d2b0",
+              "c2": "#13203a"
+            },
+            "contact": {
+              "title": "Contact Us",
+              "subtitle": "Talk to a packaging expert",
+              "parent": null,
+              "kind": "envelope",
+              "c1": "#f0dfc2",
+              "c2": "#ff6a2b"
+            },
+            "privacyPolicy": {
+              "title": "Privacy Policy",
+              "subtitle": "How we handle your information",
+              "parent": null,
+              "kind": "folder",
+              "c1": "#c89a62",
+              "c2": "#13203a"
+            },
+            "termsConditions": {
+              "title": "Terms & Conditions",
+              "subtitle": "The rules of working together",
+              "parent": null,
+              "kind": "folder",
+              "c1": "#c89a62",
+              "c2": "#13203a"
+            },
+            "sitemap2": {
+              "title": "Sitemap",
+              "subtitle": "Every page on one list",
+              "parent": null,
+              "kind": "folder",
+              "c1": "#c89a62",
+              "c2": "#13203a"
+            },
+            "thankyou": {
+              "title": "Thank You",
+              "subtitle": "We have your message",
+              "parent": null,
+              "kind": "gift-box",
+              "c1": "#5b6ee1",
+              "c2": "#ffc83d"
+            },
+            "productDetail": {
+              "title": "Product",
+              "subtitle": "",
+              "parent": {
+                "label": "Packaging",
+                "href": "/packaging"
+              },
+              "kind": "shipping-box",
+              "c1": "#c89a62",
+              "c2": "#ff6a2b"
+            },
+            "serviceDetail": {
+              "title": "Service",
+              "subtitle": "",
+              "parent": {
+                "label": "Services",
+                "href": "/service"
+              },
+              "kind": "pizza-box",
+              "c1": "#c89a62",
+              "c2": "#e4521a"
+            },
+            "blogDetail": {
+              "title": "Blog",
+              "subtitle": "",
+              "parent": {
+                "label": "Blog",
+                "href": "/blog"
+              },
+              "kind": "folder",
+              "c1": "#ff9ab5",
+              "c2": "#13203a"
+            }
+          }
+        }
+      },
+      "SiteChromeContent": {
+        "variants": {
+          "PkgSiteChrome1": {
+            "brandName": "PackPro",
+            "brandShort": "PackPro",
+            "tagline": "Pack Smart. Grow Together.",
+            "logo": "/logo.webp",
+            "metadata": {
+              "title": "PackPro — Pack Smart. Grow Together.",
+              "description": "Custom boxes, bags, pouches, labels and paper products, designed, printed and delivered across India."
+            },
+            "announcement": {
+              "text": "Free sample kit and dieline with every first order",
+              "cta": "Get yours →",
+              "href": "/sampleKit",
+              "right": "FSC® certified · Plastic-free options"
+            },
+            "phone": "+1 00000 00000",
+            "phoneHref": "tel:+100000000000",
+            "email": "info@xyz.com",
+            "emailHref": "mailto:info@xyz.com",
+            "nav": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "Packaging",
+                "href": "/packaging",
+                "children": [
+                  {
+                    "label": "All Packaging",
+                    "href": "/packaging",
+                    "text": "Boxes, bags, pouches, labels"
+                  },
+                  {
+                    "label": "Materials Guide",
+                    "href": "/materials",
+                    "text": "Board and paper explained"
+                  },
+                  {
+                    "label": "Sample Kit",
+                    "href": "/sampleKit",
+                    "text": "Free swatches and a mock-up"
+                  }
+                ]
+              },
+              {
+                "label": "Paper",
+                "href": "/paper",
+                "children": [
+                  {
+                    "label": "All Paper Products",
+                    "href": "/paper",
+                    "text": "Kraft, copier, stationery"
+                  },
+                  {
+                    "label": "Industries",
+                    "href": "/industries",
+                    "text": "Who we pack for"
+                  },
+                  {
+                    "label": "Case Studies",
+                    "href": "/caseStudies",
+                    "text": "Real results, real brands"
+                  }
+                ]
+              },
+              {
+                "label": "Services",
+                "href": "/service",
+                "children": [
+                  {
+                    "label": "What We Do",
+                    "href": "/service",
+                    "text": "Design to delivery"
+                  },
+                  {
+                    "label": "Our Process",
+                    "href": "/ourProcess",
+                    "text": "Five simple steps"
+                  },
+                  {
+                    "label": "Sustainability",
+                    "href": "/sustainability",
+                    "text": "Our green promise"
+                  }
+                ]
+              },
+              {
+                "label": "Company",
+                "href": "/aboutus",
+                "children": [
+                  {
+                    "label": "About Us",
+                    "href": "/aboutus",
+                    "text": "Our story since 2004"
+                  },
+                  {
+                    "label": "Mission & Values",
+                    "href": "/MissionVision",
+                    "text": "What guides us"
+                  },
+                  {
+                    "label": "Why Choose Us",
+                    "href": "/whyChooseUs",
+                    "text": "Six reasons brands stay"
+                  },
+                  {
+                    "label": "Team",
+                    "href": "/ourTeam",
+                    "text": "The people behind it"
+                  },
+                  {
+                    "label": "Gallery",
+                    "href": "/gallery",
+                    "text": "Our work"
+                  },
+                  {
+                    "label": "Awards & Certificates",
+                    "href": "/awards",
+                    "text": "Standards we meet"
+                  },
+                  {
+                    "label": "Blog",
+                    "href": "/blog",
+                    "text": "Guides and ideas"
+                  }
+                ]
+              },
+              {
+                "label": "Contact",
+                "href": "/contact"
+              }
+            ],
+            "headerCta": {
+              "label": "Get a Quote",
+              "href": "/getQuote"
+            },
+            "footer": {
+              "description": "PackPro designs, prints and delivers packaging and paper products for 120+ brands across India, from corrugated boxes to kraft rolls.",
+              "socials": [
+                {
+                  "platform": "instagram",
+                  "href": "https://www.instagram.com/"
+                },
+                {
+                  "platform": "facebook",
+                  "href": "https://www.facebook.com/"
+                },
+                {
+                  "platform": "linkedin",
+                  "href": "https://www.linkedin.com/"
+                },
+                {
+                  "platform": "youtube",
+                  "href": "https://www.youtube.com/"
+                }
+              ],
+              "columns": [
+                {
+                  "title": "Packaging",
+                  "links": [
+                    {
+                      "label": "Shipping Boxes",
+                      "href": "/product/corrugated-shipping-boxes"
+                    },
+                    {
+                      "label": "Mailer Boxes",
+                      "href": "/product/e-commerce-mailer-boxes"
+                    },
+                    {
+                      "label": "Gift Boxes",
+                      "href": "/product/rigid-gift-boxes"
+                    },
+                    {
+                      "label": "Paper Bags",
+                      "href": "/product/kraft-paper-bags"
+                    },
+                    {
+                      "label": "Pouches",
+                      "href": "/product/stand-up-pouches"
+                    },
+                    {
+                      "label": "Labels",
+                      "href": "/product/labels-and-stickers"
+                    }
+                  ]
+                },
+                {
+                  "title": "Paper",
+                  "links": [
+                    {
+                      "label": "Kraft Rolls",
+                      "href": "/product/kraft-paper-rolls"
+                    },
+                    {
+                      "label": "Copier Paper",
+                      "href": "/product/copier-and-office-paper"
+                    },
+                    {
+                      "label": "Notebooks",
+                      "href": "/product/custom-notebooks"
+                    },
+                    {
+                      "label": "Envelopes",
+                      "href": "/product/envelopes-and-mailers"
+                    },
+                    {
+                      "label": "Brochures",
+                      "href": "/product/brochures-and-catalogues"
+                    },
+                    {
+                      "label": "Art Paper",
+                      "href": "/product/specialty-art-paper"
+                    }
+                  ]
+                },
+                {
+                  "title": "Company",
+                  "links": [
+                    {
+                      "label": "About Us",
+                      "href": "/aboutus"
+                    },
+                    {
+                      "label": "Services",
+                      "href": "/service"
+                    },
+                    {
+                      "label": "Sustainability",
+                      "href": "/sustainability"
+                    },
+                    {
+                      "label": "Case Studies",
+                      "href": "/caseStudies"
+                    },
+                    {
+                      "label": "Blog",
+                      "href": "/blog"
+                    },
+                    {
+                      "label": "FAQs",
+                      "href": "/faqs"
+                    }
+                  ]
+                }
+              ],
+              "contactTitle": "Reach Us",
+              "addressLines": [
+                "245 W 17th Street,",
+                "New York, NY 10011, USA"
+              ],
+              "phone": "+1 00000 00000",
+              "phoneHref": "tel:+100000000000",
+              "email": "info@xyz.com",
+              "emailHref": "mailto:info@xyz.com",
+              "badges": [
+                {
+                  "icon": "Truck",
+                  "label": "Pan-India delivery"
+                },
+                {
+                  "icon": "Leaf",
+                  "label": "FSC® certified"
+                },
+                {
+                  "icon": "PackageOpen",
+                  "label": "Free samples"
+                },
+                {
+                  "icon": "Headphones",
+                  "label": "Dedicated support"
+                }
+              ],
+              "copyright": "Copyright © 2026 PackPro Packaging & Paper. All rights reserved.",
+              "legalLinks": [
+                {
+                  "label": "Privacy Policy",
+                  "href": "/privacyPolicy"
+                },
+                {
+                  "label": "Terms & Conditions",
+                  "href": "/termsConditions"
+                },
+                {
+                  "label": "Sitemap",
+                  "href": "/sitemap2"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "HomeHero": {
+        "variants": {
+          "PkgHomeHero1": {
+            "slides": [
+              {
+                "eyebrow": "Custom Packaging",
+                "title": "Boxes that protect, and get noticed",
+                "highlight": "get noticed",
+                "text": "Corrugated, rigid and kraft packaging made to your exact size, with free dielines and samples in 24 hours.",
+                "kind": "shipping-box",
+                "c1": "#c89a62",
+                "c2": "#ff6a2b",
+                "bg": "from-[#ff6a2b] via-[#ff8a4c] to-[#ffb36b]",
+                "chips": [
+                  "100% recyclable",
+                  "Free dieline"
+                ],
+                "cta": {
+                  "label": "Explore Packaging",
+                  "href": "/packaging"
+                }
+              },
+              {
+                "eyebrow": "Paper Products",
+                "title": "Paper that performs, roll after roll",
+                "highlight": "performs",
+                "text": "Kraft rolls, copier paper, notebooks and envelopes, with bulk pricing and fast, reliable supply.",
+                "kind": "paper-roll",
+                "c1": "#c89a62",
+                "c2": "#13203a",
+                "bg": "from-[#5b6ee1] via-[#7a64e8] to-[#a58bff]",
+                "chips": [
+                  "FSC® options",
+                  "Cut to size"
+                ],
+                "cta": {
+                  "label": "Explore Paper",
+                  "href": "/paper"
+                }
+              },
+              {
+                "eyebrow": "Plastic-free Switch",
+                "title": "Swap plastic for paper, without the extra cost",
+                "highlight": "without the extra cost",
+                "text": "Kraft bags, paper mailers and compostable cups that look better and recycle easily.",
+                "kind": "paper-bag",
+                "c1": "#c89a62",
+                "c2": "#2fa05a",
+                "bg": "from-[#1f8a4c] via-[#2fa05a] to-[#6fc98b]",
+                "chips": [
+                  "Water-based inks",
+                  "Compostable"
+                ],
+                "cta": {
+                  "label": "See Sustainability",
+                  "href": "/sustainability"
+                }
+              }
+            ],
+            "secondary": {
+              "label": "Get a Quote",
+              "href": "/getQuote"
+            },
+            "phone": "+1 00000 00000",
+            "stats": [
+              {
+                "value": 120,
+                "suffix": "+",
+                "label": "Brands served"
+              },
+              {
+                "value": 20,
+                "suffix": "+",
+                "label": "Years of craft"
+              },
+              {
+                "value": 48,
+                "suffix": " hr",
+                "label": "Printed samples"
+              }
+            ]
+          }
+        }
+      },
+      "TapeMarquee": {
+        "variants": {
+          "PkgTapeMarquee1": {
+            "rows": [
+              [
+                "Pack Smart. Grow Together.",
+                "Custom Boxes",
+                "Kraft Paper",
+                "Pouches & Bags",
+                "Labels & Stickers",
+                "FSC® Certified"
+              ],
+              [
+                "Free Dielines",
+                "Plastic-free",
+                "Short Runs",
+                "Pan-India Delivery",
+                "24-hr Samples"
+              ]
+            ]
+          }
+        }
+      },
+      "CategoryDuo": {
+        "variants": {
+          "PkgCategoryDuo1": {
+            "eyebrow": "Two worlds, one partner",
+            "title": "Shop by what you need",
+            "highlight": "what you need",
+            "cards": [
+              {
+                "title": "Packaging",
+                "text": "Boxes, mailers, bags, pouches, cups and labels, designed around your product.",
+                "href": "/packaging",
+                "tone": "peach",
+                "count": "11 product families",
+                "kinds": [
+                  [
+                    "shipping-box",
+                    "#c89a62",
+                    "#ff6a2b"
+                  ],
+                  [
+                    "pouch",
+                    "#ff7f6b",
+                    "#ffffff"
+                  ],
+                  [
+                    "gift-box",
+                    "#5b6ee1",
+                    "#ffc83d"
+                  ]
+                ]
+              },
+              {
+                "title": "Paper",
+                "text": "Kraft rolls, copier paper, notebooks, envelopes and print collateral.",
+                "href": "/paper",
+                "tone": "lilac",
+                "count": "6 product families",
+                "kinds": [
+                  [
+                    "paper-roll",
+                    "#c89a62",
+                    "#13203a"
+                  ],
+                  [
+                    "notebook",
+                    "#13203a",
+                    "#ffc83d"
+                  ],
+                  [
+                    "envelope",
+                    "#f0dfc2",
+                    "#ff6a2b"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "PkgAbout1": {
+            "eyebrow": "About PackPro",
+            "title": "Your trusted partner in custom packaging & paper",
+            "highlight": "custom packaging & paper",
+            "paragraphs": [
+              "We are a family-run packaging and paper company from Vapi, Gujarat. Since 2004 we have helped start-ups, retailers and manufacturers protect and present their products with boxes, bags, pouches and paper that are made to measure.",
+              "Design, printing, converting and finishing all happen in our own plant, so we control the quality, the timeline and the price."
+            ],
+            "points": [
+              {
+                "icon": "Gem",
+                "title": "Premium Quality",
+                "text": "ISO-certified, batch-traced production."
+              },
+              {
+                "icon": "Cpu",
+                "title": "Modern Machinery",
+                "text": "Offset, flexo, digital and automated die-cutting."
+              },
+              {
+                "icon": "Headphones",
+                "title": "Dedicated Support",
+                "text": "One account manager for every brand."
+              }
+            ],
+            "stats": [
+              {
+                "value": 120,
+                "suffix": "+",
+                "label": "Happy Brands"
+              },
+              {
+                "value": 17,
+                "suffix": "",
+                "label": "Product Families"
+              },
+              {
+                "value": 20,
+                "suffix": "+",
+                "label": "Years Experience"
+              },
+              {
+                "value": 24,
+                "suffix": "/6",
+                "label": "Support"
+              }
+            ],
+            "cta": {
+              "label": "Learn More",
+              "href": "/aboutus"
+            },
+            "kinds": [
+              [
+                "gift-box",
+                "#5b6ee1",
+                "#ffc83d"
+              ],
+              [
+                "mailer",
+                "#d9b078",
+                "#13203a"
+              ],
+              [
+                "stickers",
+                "#ff6a2b",
+                "#2fa05a"
+              ]
+            ]
+          }
+        }
+      },
+      "Stats": {
+        "variants": {
+          "PkgStats1": {
+            "items": [
+              {
+                "value": 120,
+                "suffix": "+",
+                "label": "Brands served",
+                "icon": "Building2"
+              },
+              {
+                "value": 90,
+                "suffix": "K",
+                "label": "Sq ft plant",
+                "icon": "Factory"
+              },
+              {
+                "value": 2.5,
+                "decimals": 1,
+                "suffix": "M",
+                "label": "Boxes / month",
+                "icon": "Boxes"
+              },
+              {
+                "value": 98,
+                "suffix": "%",
+                "label": "On-time delivery",
+                "icon": "Truck"
+              }
+            ]
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "PkgServices1": {
+            "eyebrow": "Our services",
+            "title": "Everything between your idea and the doorstep",
+            "highlight": "idea and the doorstep",
+            "description": "Design it, sample it, print it, store it, ship it. One partner for the whole pack.",
+            "cta": {
+              "label": "View All Services",
+              "href": "/service"
+            },
+            "readMore": "Learn more",
+            "items": [
+              {
+                "slug": "structural-design",
+                "title": "Structural Design",
+                "icon": "Ruler",
+                "tone": "sky",
+                "kind": "shipping-box",
+                "c1": "#c89a62",
+                "c2": "#ff6a2b",
+                "short": "Dielines, fit and strength engineered around your product.",
+                "description": [
+                  "Great packaging starts with structure. Our designers draw the dieline around your exact product, test the fit on CAD and build a white sample, so the box protects what's inside with the least material.",
+                  "We optimise for strength, shipping cost and unboxing, and hand you print-ready dielines you own."
+                ],
+                "benefits": [
+                  "Free dieline for every order",
+                  "CAD & 3D visualisation",
+                  "Material-saving structures",
+                  "Drop & compression tested"
+                ],
+                "includes": [
+                  "Dieline & CAD drawings",
+                  "3D mock-up",
+                  "White sample",
+                  "Material recommendation"
+                ]
+              },
+              {
+                "slug": "custom-printing",
+                "title": "Custom Printing",
+                "icon": "Printer",
+                "tone": "peach",
+                "kind": "mailer",
+                "c1": "#d9b078",
+                "c2": "#13203a",
+                "short": "Flexo, offset, digital and gravure, matched to your run.",
+                "description": [
+                  "Six-colour offset for volume, digital for short runs, flexo for corrugated and gravure for pouches, all colour-matched to your brand Pantone.",
+                  "Water-based and soy inks are standard, so your packaging stays food-safe and easy to recycle."
+                ],
+                "benefits": [
+                  "Pantone colour matching",
+                  "Short runs from 100 pcs",
+                  "Water-based inks",
+                  "Free digital proof"
+                ],
+                "includes": [
+                  "Colour-managed proofs",
+                  "Pantone & CMYK",
+                  "Variable data & QR",
+                  "Inline quality checks"
+                ]
+              },
+              {
+                "slug": "finishing-embellishment",
+                "title": "Finishing & Embellishment",
+                "icon": "Sparkles",
+                "tone": "lilac",
+                "kind": "gift-box",
+                "c1": "#5b6ee1",
+                "c2": "#ffc83d",
+                "short": "Foil, emboss, spot UV and lamination that make it feel premium.",
+                "description": [
+                  "The finish is what a customer feels first. Hot-foil in gold, silver or holographic, embossing, deboss, spot UV, soft-touch lamination and more.",
+                  "We combine finishes on one pass, so even small runs look like luxury packs."
+                ],
+                "benefits": [
+                  "Foil, emboss & deboss",
+                  "Soft-touch & matte lamination",
+                  "Spot UV highlights",
+                  "Window patching & gluing"
+                ],
+                "includes": [
+                  "Finish samples",
+                  "Tooling & dies",
+                  "Hand-finishing",
+                  "Quality inspection"
+                ]
+              },
+              {
+                "slug": "sampling-prototyping",
+                "title": "Sampling & Prototyping",
+                "icon": "PackageOpen",
+                "tone": "butter",
+                "kind": "pizza-box",
+                "c1": "#c89a62",
+                "c2": "#e4521a",
+                "short": "Hold your pack in 48 hours, before you commit to a run.",
+                "description": [
+                  "Test fit, feel and finish before production. Plain white samples in 24 hours, printed digital prototypes in 48 hours and pre-production samples on the real board.",
+                  "Our free sample kit includes board swatches so you can compare materials in your hands."
+                ],
+                "benefits": [
+                  "White sample in 24 hrs",
+                  "Printed prototype in 48 hrs",
+                  "Free material swatch kit",
+                  "Unlimited revisions"
+                ],
+                "includes": [
+                  "White dummy",
+                  "Digital print prototype",
+                  "Pre-production sample",
+                  "Swatch kit"
+                ]
+              },
+              {
+                "slug": "warehousing-fulfilment",
+                "title": "Warehousing & Fulfilment",
+                "icon": "Truck",
+                "tone": "mint",
+                "kind": "box-stack",
+                "c1": "#c89a62",
+                "c2": "#2fa05a",
+                "short": "We store your packs and ship them when you need them.",
+                "description": [
+                  "Order big, get the best price, and let us hold the stock. Our Vapi and Bengaluru warehouses store your packaging and release it in batches, on your schedule.",
+                  "Pick-and-pack and kitting are available if you want us to assemble finished parcels, too."
+                ],
+                "benefits": [
+                  "Call-off scheduling",
+                  "Kitting & assembly",
+                  "Pan-India delivery",
+                  "Real-time stock tracking"
+                ],
+                "includes": [
+                  "Pallet storage",
+                  "Batch dispatch",
+                  "Stock dashboard",
+                  "Pick & pack"
+                ]
+              },
+              {
+                "slug": "sustainable-sourcing",
+                "title": "Sustainable Sourcing",
+                "icon": "Recycle",
+                "tone": "rose",
+                "kind": "paper-bag",
+                "c1": "#c89a62",
+                "c2": "#2fa05a",
+                "short": "FSC® board, recycled liners and plastic-free swaps.",
+                "description": [
+                  "We help you move away from plastic and over-packaging: FSC®-certified board, recycled liners, water-based coatings and right-sized structures.",
+                  "Each project comes with a packaging footprint report, so you can show customers real numbers."
+                ],
+                "benefits": [
+                  "FSC® & recycled boards",
+                  "Plastic-free alternatives",
+                  "Right-sizing audits",
+                  "Carbon footprint report"
+                ],
+                "includes": [
+                  "Material audit",
+                  "Footprint report",
+                  "Plastic-free swap plan",
+                  "Certification support"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Products": {
+        "variants": {
+          "PkgProducts1": {
+            "eyebrow": "Our products",
+            "title": "Wide range of packaging & paper",
+            "highlight": "packaging & paper",
+            "description": "Pick a product, choose a size and quantity, and we will quote within 24 hours.",
+            "cta": {
+              "label": "View All Packaging",
+              "href": "/packaging"
+            },
+            "quote": "Get quote",
+            "items": [
+              {
+                "slug": "corrugated-shipping-boxes",
+                "name": "Corrugated Shipping Boxes",
+                "category": "Packaging",
+                "sub": "Boxes",
+                "kind": "shipping-box",
+                "c1": "#c89a62",
+                "c2": "#ff6a2b",
+                "tone": "peach",
+                "icon": "Box",
+                "short": "3, 5 and 7-ply corrugated cartons cut to your exact size.",
+                "description": "Our workhorse carton. Made from virgin and recycled kraft liners with B, C or E flute, die-cut to your dimensions, so products sit snug and ship safe. Printed on the outside, plain or branded on the inside.",
+                "specs": [
+                  [
+                    "Board",
+                    "3 / 5 / 7-ply corrugated"
+                  ],
+                  [
+                    "Flute",
+                    "E, B, C or BC"
+                  ],
+                  [
+                    "Max size",
+                    "1200 × 800 × 800 mm"
+                  ],
+                  [
+                    "Burst strength",
+                    "Up to 25 kg/cm²"
+                  ]
+                ],
+                "materials": [
+                  "Kraft liner",
+                  "Test liner",
+                  "White top liner"
+                ],
+                "uses": [
+                  "E-commerce shipping",
+                  "Industrial goods",
+                  "Moving & storage"
+                ],
+                "features": [
+                  "Custom sizes, zero minimum dimension",
+                  "Up to 4-colour flexo or 6-colour digital print",
+                  "Edge-crush rated for stacking",
+                  "100% recyclable"
+                ],
+                "moq": "500 pcs",
+                "lead": "7–10 days",
+                "price": "from ₹14 / box"
+              },
+              {
+                "slug": "e-commerce-mailer-boxes",
+                "name": "E-commerce Mailer Boxes",
+                "category": "Packaging",
+                "sub": "Boxes",
+                "kind": "mailer",
+                "c1": "#d9b078",
+                "c2": "#13203a",
+                "tone": "sky",
+                "icon": "PackageOpen",
+                "short": "Tuck-top mailers that make unboxing a brand moment.",
+                "description": "A self-locking, glue-free mailer that arrives flat and folds in seconds. Print edge-to-edge on the outside and a thank-you message inside, so every parcel feels like a gift.",
+                "specs": [
+                  [
+                    "Board",
+                    "E-flute corrugated"
+                  ],
+                  [
+                    "Closure",
+                    "Tuck-in lock, no tape"
+                  ],
+                  [
+                    "Print",
+                    "Outside + inside"
+                  ],
+                  [
+                    "Sizes",
+                    "From 100 × 80 × 30 mm"
+                  ]
+                ],
+                "materials": [
+                  "E-flute kraft",
+                  "White-top corrugated"
+                ],
+                "uses": [
+                  "Subscription boxes",
+                  "Apparel & accessories",
+                  "Cosmetics sets"
+                ],
+                "features": [
+                  "Flat-packed to save storage",
+                  "Full-bleed inside print",
+                  "Optional foil & spot UV",
+                  "Plastic-free"
+                ],
+                "moq": "300 pcs",
+                "lead": "6–9 days",
+                "price": "from ₹22 / box"
+              },
+              {
+                "slug": "rigid-gift-boxes",
+                "name": "Rigid Gift Boxes",
+                "category": "Packaging",
+                "sub": "Boxes",
+                "kind": "gift-box",
+                "c1": "#5b6ee1",
+                "c2": "#ffc83d",
+                "tone": "lilac",
+                "icon": "Gift",
+                "short": "Luxury lift-off lid boxes wrapped in art paper.",
+                "description": "Thick greyboard wrapped by hand in art paper or textured stock. Magnetic, ribbon or lift-off lids, with foam, EVA or paper inserts cut to hold your product perfectly.",
+                "specs": [
+                  [
+                    "Board",
+                    "1.5–3 mm greyboard"
+                  ],
+                  [
+                    "Wrap",
+                    "Art, textured or leatherette"
+                  ],
+                  [
+                    "Closure",
+                    "Lid, magnet or ribbon"
+                  ],
+                  [
+                    "Insert",
+                    "Paper, EVA or foam"
+                  ]
+                ],
+                "materials": [
+                  "Greyboard",
+                  "Art paper",
+                  "Specialty wraps"
+                ],
+                "uses": [
+                  "Jewellery & watches",
+                  "Corporate gifting",
+                  "Premium cosmetics"
+                ],
+                "features": [
+                  "Hot-foil, emboss & deboss",
+                  "Magnetic and drawer styles",
+                  "Custom inserts included",
+                  "Fully hand-finished"
+                ],
+                "moq": "200 pcs",
+                "lead": "12–15 days",
+                "price": "from ₹68 / box"
+              },
+              {
+                "slug": "food-pizza-boxes",
+                "name": "Pizza & Bakery Boxes",
+                "category": "Packaging",
+                "sub": "Food",
+                "kind": "pizza-box",
+                "c1": "#c89a62",
+                "c2": "#e4521a",
+                "tone": "butter",
+                "icon": "Pizza",
+                "short": "Grease-resistant, food-safe boxes that stay crisp.",
+                "description": "Food-grade corrugated and board boxes with a grease-barrier coating. Vented designs keep crusts crisp; window cartons show off cakes and cookies.",
+                "specs": [
+                  [
+                    "Board",
+                    "E-flute or 350 gsm FBB"
+                  ],
+                  [
+                    "Barrier",
+                    "Grease-resistant, PFAS-free"
+                  ],
+                  [
+                    "Sizes",
+                    "7\" to 18\" pizza, cake & snack"
+                  ],
+                  [
+                    "Safety",
+                    "Food-contact certified"
+                  ]
+                ],
+                "materials": [
+                  "Food-grade kraft",
+                  "FBB board"
+                ],
+                "uses": [
+                  "Pizzerias & QSR",
+                  "Bakeries & cafés",
+                  "Cloud kitchens"
+                ],
+                "features": [
+                  "Steam-vent options",
+                  "Window cut-outs",
+                  "Water-based inks only",
+                  "Compostable liner available"
+                ],
+                "moq": "500 pcs",
+                "lead": "5–8 days",
+                "price": "from ₹9 / box"
+              },
+              {
+                "slug": "kraft-paper-bags",
+                "name": "Kraft Paper Bags",
+                "category": "Packaging",
+                "sub": "Bags & Pouches",
+                "kind": "paper-bag",
+                "c1": "#c89a62",
+                "c2": "#2fa05a",
+                "tone": "mint",
+                "icon": "ShoppingBag",
+                "short": "Sturdy, plastic-free carry bags with twisted-paper handles.",
+                "description": "Strong kraft bags in flat-handle, twisted-handle and SOS styles. Natural brown, bleached white or full-colour printed, sized for retail, food and take-away.",
+                "specs": [
+                  [
+                    "Paper",
+                    "80–150 gsm kraft"
+                  ],
+                  [
+                    "Handle",
+                    "Twisted or flat paper"
+                  ],
+                  [
+                    "Capacity",
+                    "Up to 10 kg"
+                  ],
+                  [
+                    "Print",
+                    "Flexo up to 4 colours"
+                  ]
+                ],
+                "materials": [
+                  "Virgin kraft",
+                  "Recycled kraft",
+                  "White kraft"
+                ],
+                "uses": [
+                  "Retail & boutiques",
+                  "Take-away food",
+                  "Events & expos"
+                ],
+                "features": [
+                  "Reinforced base & handles",
+                  "Matte or gloss lamination",
+                  "Plastic-free option",
+                  "Low MOQ for local brands"
+                ],
+                "moq": "1,000 pcs",
+                "lead": "7–10 days",
+                "price": "from ₹6 / bag"
+              },
+              {
+                "slug": "stand-up-pouches",
+                "name": "Stand-up Pouches",
+                "category": "Packaging",
+                "sub": "Bags & Pouches",
+                "kind": "pouch",
+                "c1": "#ff7f6b",
+                "c2": "#ffffff",
+                "tone": "rose",
+                "icon": "Cookie",
+                "short": "Resealable pouches with window, zip and tear-notch.",
+                "description": "Barrier pouches for snacks, spices, coffee and pet food. Choose matte, gloss or kraft look, with zip, valve, window and tear-notch options.",
+                "specs": [
+                  [
+                    "Structure",
+                    "PET / PE or kraft / PE"
+                  ],
+                  [
+                    "Closure",
+                    "Zip, valve, tear-notch"
+                  ],
+                  [
+                    "Sizes",
+                    "50 g – 5 kg"
+                  ],
+                  [
+                    "Finish",
+                    "Matte, gloss, soft-touch"
+                  ]
+                ],
+                "materials": [
+                  "PET / PE laminate",
+                  "Kraft / PE",
+                  "Recyclable mono-PE"
+                ],
+                "uses": [
+                  "Snacks & spices",
+                  "Coffee & tea",
+                  "Pet food"
+                ],
+                "features": [
+                  "Rotogravure or digital print",
+                  "Barrier for shelf life",
+                  "Recyclable mono-material",
+                  "Clear window options"
+                ],
+                "moq": "1,000 pcs",
+                "lead": "10–14 days",
+                "price": "from ₹5 / pouch"
+              },
+              {
+                "slug": "mailer-tubes",
+                "name": "Mailer Tubes",
+                "category": "Packaging",
+                "sub": "Industrial",
+                "kind": "tube",
+                "c1": "#e8d2b0",
+                "c2": "#13203a",
+                "tone": "kraft",
+                "icon": "ScrollText",
+                "short": "Round tubes for posters, tea, candles and cosmetics.",
+                "description": "Spiral-wound paper tubes with metal or plastic caps. Print directly on the wrap, from poster mailers to premium tea and cosmetics canisters.",
+                "specs": [
+                  [
+                    "Wall",
+                    "1–3 mm paperboard"
+                  ],
+                  [
+                    "Caps",
+                    "Paper, metal or plastic"
+                  ],
+                  [
+                    "Diameter",
+                    "25 – 300 mm"
+                  ],
+                  [
+                    "Length",
+                    "Up to 1.2 m"
+                  ]
+                ],
+                "materials": [
+                  "Kraft board",
+                  "Printed wrap"
+                ],
+                "uses": [
+                  "Posters & art",
+                  "Tea & coffee",
+                  "Candles & cosmetics"
+                ],
+                "features": [
+                  "Crush-resistant walls",
+                  "Printed label wrap",
+                  "Resealable caps",
+                  "Plastic-free option"
+                ],
+                "moq": "500 pcs",
+                "lead": "9–12 days",
+                "price": "from ₹18 / tube"
+              },
+              {
+                "slug": "labels-and-stickers",
+                "name": "Labels & Stickers",
+                "category": "Packaging",
+                "sub": "Industrial",
+                "kind": "stickers",
+                "c1": "#ff6a2b",
+                "c2": "#2fa05a",
+                "tone": "butter",
+                "icon": "Tag",
+                "short": "Roll labels, die-cut stickers and tamper seals.",
+                "description": "Pressure-sensitive labels on rolls or sheets, in paper, film or kraft. Any shape, with varnish, foil or holographic effects, and tamper-evident seals for security.",
+                "specs": [
+                  [
+                    "Material",
+                    "Paper, kraft or PP film"
+                  ],
+                  [
+                    "Form",
+                    "Roll or sheet"
+                  ],
+                  [
+                    "Shape",
+                    "Any die-cut"
+                  ],
+                  [
+                    "Adhesive",
+                    "Permanent or removable"
+                  ]
+                ],
+                "materials": [
+                  "Coated paper",
+                  "Kraft paper",
+                  "BOPP film"
+                ],
+                "uses": [
+                  "Product branding",
+                  "Shipping & barcodes",
+                  "Seals & tamper-proof"
+                ],
+                "features": [
+                  "Waterproof options",
+                  "Digital short runs",
+                  "Variable data & QR",
+                  "Foil & holographic"
+                ],
+                "moq": "500 pcs",
+                "lead": "4–6 days",
+                "price": "from ₹1.2 / label"
+              },
+              {
+                "slug": "paper-cups",
+                "name": "Paper Cups & Sleeves",
+                "category": "Packaging",
+                "sub": "Food",
+                "kind": "cup",
+                "c1": "#f6efe2",
+                "c2": "#ff6a2b",
+                "tone": "peach",
+                "icon": "Coffee",
+                "short": "Single and double-wall cups with printed sleeves.",
+                "description": "Hot and cold paper cups in 4–16 oz, with water-based barrier coating, matching lids and printed sleeves. Your brand, in every café hand.",
+                "specs": [
+                  [
+                    "Wall",
+                    "Single, double or ripple"
+                  ],
+                  [
+                    "Sizes",
+                    "4 oz – 16 oz"
+                  ],
+                  [
+                    "Lining",
+                    "PE or water-based"
+                  ],
+                  [
+                    "Lids",
+                    "PLA / paper"
+                  ]
+                ],
+                "materials": [
+                  "Food-grade board",
+                  "PLA lining"
+                ],
+                "uses": [
+                  "Cafés & QSR",
+                  "Events",
+                  "Vending"
+                ],
+                "features": [
+                  "Hot & cold safe",
+                  "Compostable lining option",
+                  "Custom sleeves",
+                  "Stackable nesting"
+                ],
+                "moq": "5,000 pcs",
+                "lead": "10–14 days",
+                "price": "from ₹2.4 / cup"
+              },
+              {
+                "slug": "juice-and-milk-cartons",
+                "name": "Food & Beverage Cartons",
+                "category": "Packaging",
+                "sub": "Food",
+                "kind": "carton",
+                "c1": "#7cc7ec",
+                "c2": "#13203a",
+                "tone": "sky",
+                "icon": "Utensils",
+                "short": "Gable-top and brick cartons for liquids and dry food.",
+                "description": "Barrier-coated cartons for juice, milk, grains and ready-to-eat food. Strong, printable, and easy to recycle through paper streams.",
+                "specs": [
+                  [
+                    "Board",
+                    "Barrier-coated paperboard"
+                  ],
+                  [
+                    "Format",
+                    "Gable, brick, window"
+                  ],
+                  [
+                    "Volume",
+                    "200 ml – 2 L"
+                  ],
+                  [
+                    "Print",
+                    "Offset up to 6 colours"
+                  ]
+                ],
+                "materials": [
+                  "FBB",
+                  "Barrier-coated board"
+                ],
+                "uses": [
+                  "Juices & dairy",
+                  "Dry foods",
+                  "Ready meals"
+                ],
+                "features": [
+                  "Leak-proof barrier",
+                  "Offset litho quality",
+                  "Easy-open spouts",
+                  "Recycling-ready"
+                ],
+                "moq": "3,000 pcs",
+                "lead": "12–16 days",
+                "price": "from ₹3.8 / carton"
+              },
+              {
+                "slug": "heavy-duty-master-cartons",
+                "name": "Master & Bulk Cartons",
+                "category": "Packaging",
+                "sub": "Industrial",
+                "kind": "box-stack",
+                "c1": "#c89a62",
+                "c2": "#ff6a2b",
+                "tone": "peach",
+                "icon": "Boxes",
+                "short": "Palletised cartons built for export and warehousing.",
+                "description": "Double-wall and triple-wall cartons engineered for pallets, export shipments and heavy loads. Tested for stacking, drop and vibration.",
+                "specs": [
+                  [
+                    "Board",
+                    "5 & 7-ply, BC / EB flute"
+                  ],
+                  [
+                    "Load",
+                    "Up to 40 kg"
+                  ],
+                  [
+                    "Style",
+                    "RSC, HSC, die-cut"
+                  ],
+                  [
+                    "Tests",
+                    "BCT, drop, vibration"
+                  ]
+                ],
+                "materials": [
+                  "Virgin kraft",
+                  "Recycled liner"
+                ],
+                "uses": [
+                  "Export",
+                  "Warehousing",
+                  "Bulk distribution"
+                ],
+                "features": [
+                  "Palletisation support",
+                  "Moisture-resistant coating",
+                  "Printed handling marks",
+                  "Edge protectors"
+                ],
+                "moq": "300 pcs",
+                "lead": "8–12 days",
+                "price": "from ₹36 / carton"
+              },
+              {
+                "slug": "kraft-paper-rolls",
+                "name": "Kraft Paper Rolls",
+                "category": "Paper",
+                "sub": "Craft & Stationery",
+                "kind": "paper-roll",
+                "c1": "#c89a62",
+                "c2": "#13203a",
+                "tone": "kraft",
+                "icon": "ScrollText",
+                "short": "Natural and bleached kraft in rolls and sheets.",
+                "description": "Strong kraft paper from 40 to 200 gsm, supplied in jumbo rolls, slit rolls or cut sheets. For void-fill, wrapping, bag-making and corrugation.",
+                "specs": [
+                  [
+                    "Weight",
+                    "40 – 200 gsm"
+                  ],
+                  [
+                    "Colour",
+                    "Natural, white, black"
+                  ],
+                  [
+                    "Width",
+                    "300 – 2400 mm"
+                  ],
+                  [
+                    "Core",
+                    "3 or 6 inch"
+                  ]
+                ],
+                "materials": [
+                  "Virgin kraft",
+                  "Recycled kraft"
+                ],
+                "uses": [
+                  "Wrapping & void fill",
+                  "Bag making",
+                  "Industrial lining"
+                ],
+                "features": [
+                  "Slit to your width",
+                  "High tear strength",
+                  "Moisture-resistant grades",
+                  "FSC® options"
+                ],
+                "moq": "250 kg",
+                "lead": "5–7 days",
+                "price": "from ₹78 / kg"
+              },
+              {
+                "slug": "copier-and-office-paper",
+                "name": "Copier & Office Paper",
+                "category": "Paper",
+                "sub": "Office & Print",
+                "kind": "ream",
+                "c1": "#2c6fd6",
+                "c2": "#ff6a2b",
+                "tone": "sky",
+                "icon": "FileText",
+                "short": "A4 and A3 copier paper, 70 to 100 gsm, jam-free.",
+                "description": "Bright, smooth, laser-and-inkjet-ready paper. Available in 70, 75, 80 and 100 gsm, in A4, A3 and Legal, from recycled or FSC-certified pulp.",
+                "specs": [
+                  [
+                    "Weight",
+                    "70 / 75 / 80 / 100 gsm"
+                  ],
+                  [
+                    "Brightness",
+                    "92–168 CIE"
+                  ],
+                  [
+                    "Sizes",
+                    "A4, A3, Legal"
+                  ],
+                  [
+                    "Pack",
+                    "500 sheets / ream"
+                  ]
+                ],
+                "materials": [
+                  "FSC® pulp",
+                  "100% recycled"
+                ],
+                "uses": [
+                  "Offices & schools",
+                  "Print shops",
+                  "Government tenders"
+                ],
+                "features": [
+                  "Jam-free feeding",
+                  "Private-label wrapping",
+                  "Bulk pallet pricing",
+                  "Recycled option"
+                ],
+                "moq": "50 reams",
+                "lead": "3–5 days",
+                "price": "from ₹210 / ream"
+              },
+              {
+                "slug": "custom-notebooks",
+                "name": "Custom Notebooks & Diaries",
+                "category": "Paper",
+                "sub": "Craft & Stationery",
+                "kind": "notebook",
+                "c1": "#13203a",
+                "c2": "#ffc83d",
+                "tone": "lilac",
+                "icon": "BookOpen",
+                "short": "Spiral, hardcover and stitched notebooks with your branding.",
+                "description": "Corporate diaries, school notebooks and premium journals. Choose cover, binding, ruling and paper, and add foil logos, ribbons, pockets and elastic closures.",
+                "specs": [
+                  [
+                    "Binding",
+                    "Spiral, wiro, perfect, stitched"
+                  ],
+                  [
+                    "Paper",
+                    "60 – 120 gsm"
+                  ],
+                  [
+                    "Ruling",
+                    "Ruled, plain, dotted, grid"
+                  ],
+                  [
+                    "Covers",
+                    "Paper, PU, hardcover"
+                  ]
+                ],
+                "materials": [
+                  "Offset paper",
+                  "Cream wove",
+                  "Recycled"
+                ],
+                "uses": [
+                  "Corporate gifting",
+                  "Schools & colleges",
+                  "Events"
+                ],
+                "features": [
+                  "Foil & emboss covers",
+                  "Custom page layouts",
+                  "Ribbon & elastic options",
+                  "Low MOQ"
+                ],
+                "moq": "100 pcs",
+                "lead": "8–12 days",
+                "price": "from ₹45 / book"
+              },
+              {
+                "slug": "envelopes-and-mailers",
+                "name": "Envelopes & Paper Mailers",
+                "category": "Paper",
+                "sub": "Craft & Stationery",
+                "kind": "envelope",
+                "c1": "#f0dfc2",
+                "c2": "#ff6a2b",
+                "tone": "butter",
+                "icon": "Mail",
+                "short": "Kraft, window and padded envelopes in every size.",
+                "description": "From DL business envelopes to padded paper mailers. Peel-and-seal strips, window cut-outs and custom printing, made on high-speed envelope lines.",
+                "specs": [
+                  [
+                    "Sizes",
+                    "DL, C5, C4, custom"
+                  ],
+                  [
+                    "Paper",
+                    "80–120 gsm"
+                  ],
+                  [
+                    "Seal",
+                    "Gum or peel-and-seal"
+                  ],
+                  [
+                    "Extras",
+                    "Window, padded, mailer"
+                  ]
+                ],
+                "materials": [
+                  "Kraft",
+                  "Bond",
+                  "Padded paper"
+                ],
+                "uses": [
+                  "Corporate mail",
+                  "E-commerce documents",
+                  "Invitations"
+                ],
+                "features": [
+                  "Plastic-free padded mailers",
+                  "Window options",
+                  "Full-colour print",
+                  "Fast turnaround"
+                ],
+                "moq": "1,000 pcs",
+                "lead": "5–8 days",
+                "price": "from ₹1.6 / pc"
+              },
+              {
+                "slug": "brochures-and-catalogues",
+                "name": "Brochures & Catalogues",
+                "category": "Paper",
+                "sub": "Office & Print",
+                "kind": "folder",
+                "c1": "#2fa05a",
+                "c2": "#ffc83d",
+                "tone": "mint",
+                "icon": "FileText",
+                "short": "Folded leaflets, saddle-stitched and perfect-bound catalogues.",
+                "description": "Sales brochures, menus, product catalogues and annual reports on 100–300 gsm art, matte or uncoated paper. Offset for volume, digital for short runs.",
+                "specs": [
+                  [
+                    "Paper",
+                    "100 – 300 gsm"
+                  ],
+                  [
+                    "Binding",
+                    "Fold, saddle, perfect"
+                  ],
+                  [
+                    "Finish",
+                    "Gloss, matte, soft-touch"
+                  ],
+                  [
+                    "Sizes",
+                    "A6 – A3"
+                  ]
+                ],
+                "materials": [
+                  "Art paper",
+                  "Matte coated",
+                  "Uncoated"
+                ],
+                "uses": [
+                  "Sales & marketing",
+                  "Hotels & restaurants",
+                  "Corporate reports"
+                ],
+                "features": [
+                  "Offset & digital printing",
+                  "Spot UV and foil",
+                  "Free proof",
+                  "Variable data"
+                ],
+                "moq": "100 pcs",
+                "lead": "4–7 days",
+                "price": "from ₹12 / pc"
+              },
+              {
+                "slug": "specialty-art-paper",
+                "name": "Specialty & Art Paper",
+                "category": "Paper",
+                "sub": "Office & Print",
+                "kind": "ream",
+                "c1": "#ff9ab5",
+                "c2": "#13203a",
+                "tone": "rose",
+                "icon": "Sparkles",
+                "short": "Textured, metallic and coloured paper for premium work.",
+                "description": "Linen, laid, felt, pearlescent and metallic stocks for invitations, luxury boxes and brand collateral. Sheets cut to size, sampled free.",
+                "specs": [
+                  [
+                    "Weight",
+                    "100 – 400 gsm"
+                  ],
+                  [
+                    "Textures",
+                    "Linen, laid, felt, cotton"
+                  ],
+                  [
+                    "Colours",
+                    "60+ shades"
+                  ],
+                  [
+                    "Sheet",
+                    "SRA3, 70 × 100 cm"
+                  ]
+                ],
+                "materials": [
+                  "Cotton blend",
+                  "Pearl",
+                  "Metallic"
+                ],
+                "uses": [
+                  "Invitations",
+                  "Luxury packaging",
+                  "Brand collateral"
+                ],
+                "features": [
+                  "Free swatch book",
+                  "Sheets cut to size",
+                  "Foil-friendly",
+                  "Acid-free options"
+                ],
+                "moq": "100 sheets",
+                "lead": "4–6 days",
+                "price": "from ₹14 / sheet"
+              },
+              {
+                "slug": "paper-gift-bags",
+                "name": "Paper Gift Bags",
+                "category": "Packaging",
+                "sub": "Bags & Pouches",
+                "kind": "paper-bag",
+                "c1": "#e85d8a",
+                "c2": "#ffffff",
+                "tone": "rose",
+                "icon": "Gift",
+                "short": "Premium laminated gift bags with ribbon handles for retail and gifting.",
+                "description": "Rigid-feel gift bags in matt or gloss lamination with satin ribbon or rope handles. Printed in full colour with foil, spot UV or embossing for boutiques, jewellers and festive gifting.",
+                "specs": [
+                  [
+                    "Paper",
+                    "157–250 gsm art card"
+                  ],
+                  [
+                    "Handle",
+                    "Satin ribbon or cotton rope"
+                  ],
+                  [
+                    "Finish",
+                    "Matt / gloss lamination, foil"
+                  ],
+                  [
+                    "Sizes",
+                    "Small, medium, large, custom"
+                  ]
+                ],
+                "materials": [
+                  "Art card",
+                  "Kraft card",
+                  "Coated board"
+                ],
+                "uses": [
+                  "Boutiques & jewellers",
+                  "Weddings & festive gifting",
+                  "Corporate gifting"
+                ],
+                "features": [
+                  "Reinforced top fold & base",
+                  "Foil, spot UV & emboss options",
+                  "Ribbon or rope handles",
+                  "Low MOQ for local brands"
+                ],
+                "moq": "500 pcs",
+                "lead": "10–14 days",
+                "price": "from ₹18 / bag"
+              }
+            ]
+          }
+        }
+      },
+      "Process": {
+        "variants": {
+          "PkgProcess1": {
+            "eyebrow": "How we do it",
+            "title": "From your idea to the final pack",
+            "highlight": "final pack",
+            "description": "A simple, transparent six-step flow with free samples at every stage.",
+            "cta": {
+              "label": "See full process",
+              "href": "/ourProcess"
+            },
+            "steps": [
+              {
+                "number": "01",
+                "title": "Share Your Brief",
+                "icon": "FileText",
+                "tone": "sky",
+                "text": "Tell us what you pack, how many and where it ships. We reply with a quote within 24 hours."
+              },
+              {
+                "number": "02",
+                "title": "Design & Dieline",
+                "icon": "Ruler",
+                "tone": "peach",
+                "text": "Our designers draw the structure and artwork on your exact product dimensions."
+              },
+              {
+                "number": "03",
+                "title": "Sample & Approve",
+                "icon": "PackageOpen",
+                "tone": "mint",
+                "text": "Hold a white sample in 24 hours and a printed prototype in 48. Tweak until it's perfect."
+              },
+              {
+                "number": "04",
+                "title": "Print & Convert",
+                "icon": "Printer",
+                "tone": "lilac",
+                "text": "Colour-managed printing, die-cutting, gluing and finishing in our own plant."
+              },
+              {
+                "number": "05",
+                "title": "Quality Check",
+                "icon": "ShieldCheck",
+                "tone": "rose",
+                "text": "Every batch is inspected for colour, strength and finish, with a signed QC report before it leaves."
+              },
+              {
+                "number": "06",
+                "title": "Pack & Deliver",
+                "icon": "Truck",
+                "tone": "butter",
+                "text": "Palletised, wrapped and shipped across India, or stored for call-off."
+              }
+            ]
+          }
+        }
+      },
+      "Materials": {
+        "variants": {
+          "PkgMaterials1": {
+            "eyebrow": "Materials guide",
+            "title": "Pick the right board and paper",
+            "highlight": "right board",
+            "description": "Compare strength, printability and eco-friendliness at a glance.",
+            "cta": {
+              "label": "Order Sample Kit",
+              "href": "/sampleKit"
+            },
+            "items": [
+              {
+                "name": "Kraft Board",
+                "tone": "kraft",
+                "icon": "Leaf",
+                "kind": "paper-roll",
+                "c1": "#c89a62",
+                "c2": "#13203a",
+                "desc": "Strong, natural brown board from virgin or recycled fibre. The classic eco choice.",
+                "strength": 4,
+                "print": 3,
+                "eco": 5,
+                "uses": "Mailers, bags, food boxes"
+              },
+              {
+                "name": "Corrugated (E / B / C flute)",
+                "tone": "peach",
+                "icon": "Layers",
+                "kind": "shipping-box",
+                "c1": "#c89a62",
+                "c2": "#ff6a2b",
+                "desc": "Fluted layers that cushion and stack. Pick E flute for print, C flute for strength.",
+                "strength": 5,
+                "print": 3,
+                "eco": 4,
+                "uses": "Shipping & master cartons"
+              },
+              {
+                "name": "Rigid Greyboard",
+                "tone": "lilac",
+                "icon": "Gem",
+                "kind": "gift-box",
+                "c1": "#5b6ee1",
+                "c2": "#ffc83d",
+                "desc": "Dense 1.5–3 mm board wrapped in art paper for a heavy, premium feel.",
+                "strength": 5,
+                "print": 5,
+                "eco": 3,
+                "uses": "Gift & luxury boxes"
+              },
+              {
+                "name": "SBS / FBB Board",
+                "tone": "sky",
+                "icon": "Package",
+                "kind": "carton",
+                "c1": "#7cc7ec",
+                "c2": "#13203a",
+                "desc": "Bright white, smooth board with superb print and food-safe purity.",
+                "strength": 3,
+                "print": 5,
+                "eco": 4,
+                "uses": "Cartons, cosmetics, pharma"
+              },
+              {
+                "name": "Art & Matte Paper",
+                "tone": "rose",
+                "icon": "Palette",
+                "kind": "folder",
+                "c1": "#ff9ab5",
+                "c2": "#13203a",
+                "desc": "Coated paper in gloss or matte for brochures, catalogues and labels.",
+                "strength": 2,
+                "print": 5,
+                "eco": 3,
+                "uses": "Print collateral, labels"
+              },
+              {
+                "name": "Recycled Paper",
+                "tone": "mint",
+                "icon": "Recycle",
+                "kind": "ream",
+                "c1": "#2fa05a",
+                "c2": "#ffc83d",
+                "desc": "Post-consumer fibre paper with a natural, earthy look and a low footprint.",
+                "strength": 3,
+                "print": 3,
+                "eco": 5,
+                "uses": "Stationery, mailers, notebooks"
+              },
+              {
+                "name": "Greaseproof & Glassine",
+                "tone": "butter",
+                "icon": "Droplets",
+                "kind": "pizza-box",
+                "c1": "#c89a62",
+                "c2": "#e4521a",
+                "desc": "Oil and moisture-resistant paper for burgers, bakery and snacks.",
+                "strength": 2,
+                "print": 3,
+                "eco": 4,
+                "uses": "Food wraps & liners"
+              },
+              {
+                "name": "Specialty & Textured",
+                "tone": "lilac",
+                "icon": "Sparkles",
+                "kind": "envelope",
+                "c1": "#f0dfc2",
+                "c2": "#ff6a2b",
+                "desc": "Linen, laid, metallic and pearlescent stocks to set your brand apart.",
+                "strength": 2,
+                "print": 4,
+                "eco": 3,
+                "uses": "Invitations & luxury packs"
+              }
+            ]
+          }
+        }
+      },
+      "Industries": {
+        "variants": {
+          "PkgIndustries1": {
+            "eyebrow": "Industries we serve",
+            "title": "Packaging that fits how you sell",
+            "highlight": "how you sell",
+            "description": "From D2C start-ups to pharma and publishing, we know the rules of your category.",
+            "items": [
+              {
+                "name": "E-commerce & D2C",
+                "icon": "ShoppingBag",
+                "tone": "peach",
+                "kind": "mailer",
+                "c1": "#d9b078",
+                "c2": "#13203a",
+                "text": "Mailer boxes, tamper-proof bags and branded tissue."
+              },
+              {
+                "name": "Food & Bakery",
+                "icon": "Cake",
+                "tone": "butter",
+                "kind": "pizza-box",
+                "c1": "#c89a62",
+                "c2": "#e4521a",
+                "text": "Food-safe boxes, cups, cartons and greaseproof wraps."
+              },
+              {
+                "name": "Cosmetics & Beauty",
+                "icon": "Sparkles",
+                "tone": "rose",
+                "kind": "gift-box",
+                "c1": "#ff9ab5",
+                "c2": "#ffc83d",
+                "text": "Foiled folding cartons, rigid sets and sample sleeves."
+              },
+              {
+                "name": "Apparel & Fashion",
+                "icon": "Shirt",
+                "tone": "lilac",
+                "kind": "paper-bag",
+                "c1": "#b9a6ff",
+                "c2": "#13203a",
+                "text": "Shirt boxes, hang-tags, shopping bags and tissue."
+              },
+              {
+                "name": "Pharma & Health",
+                "icon": "Pill",
+                "tone": "sky",
+                "kind": "carton",
+                "c1": "#7cc7ec",
+                "c2": "#13203a",
+                "text": "GMP-grade cartons, leaflets and tamper-evident seals."
+              },
+              {
+                "name": "Electronics",
+                "icon": "Smartphone",
+                "tone": "mint",
+                "kind": "shipping-box",
+                "c1": "#c89a62",
+                "c2": "#2fa05a",
+                "text": "Anti-static inserts, rigid boxes and protective mailers."
+              },
+              {
+                "name": "Gifting & Luxury",
+                "icon": "Gift",
+                "tone": "peach",
+                "kind": "gift-box",
+                "c1": "#5b6ee1",
+                "c2": "#ffc83d",
+                "text": "Magnetic boxes, hampers, ribbons and hot-foil cards."
+              },
+              {
+                "name": "Publishing & Education",
+                "icon": "BookOpen",
+                "tone": "kraft",
+                "kind": "notebook",
+                "c1": "#13203a",
+                "c2": "#ffc83d",
+                "text": "Notebooks, books, brochures and exam stationery."
+              }
+            ]
+          }
+        }
+      },
+      "Sustainability": {
+        "variants": {
+          "PkgSustainability1": {
+            "eyebrow": "Our green promise",
+            "title": "Packaging that goes back to being paper",
+            "highlight": "back to being paper",
+            "text": "Paper is the most recycled packaging material in the world, and we make it even better: FSC® certified boards, recycled liners, plastic-free coatings and right-sized structures.",
+            "stats": [
+              {
+                "value": 82,
+                "suffix": "%",
+                "label": "Recycled content in our boards"
+              },
+              {
+                "value": 0,
+                "suffix": "",
+                "label": "Plastic in our paper range"
+              },
+              {
+                "value": 14,
+                "suffix": "K",
+                "label": "Trees saved per year"
+              },
+              {
+                "value": 100,
+                "suffix": "%",
+                "label": "Recyclable products"
+              }
+            ],
+            "loop": [
+              "Source",
+              "Print",
+              "Use",
+              "Recycle"
+            ],
+            "pledges": [
+              {
+                "icon": "Leaf",
+                "title": "FSC® certified fibre",
+                "text": "Responsibly sourced board, with chain-of-custody labels."
+              },
+              {
+                "icon": "Droplets",
+                "title": "Water-based inks",
+                "text": "Soy and water-based inks and coatings as standard."
+              },
+              {
+                "icon": "Recycle",
+                "title": "Plastic-free swaps",
+                "text": "Paper replaces bubble wrap, poly mailers and foam."
+              },
+              {
+                "icon": "Ruler",
+                "title": "Right-sized packs",
+                "text": "Less board, less air, less freight and emissions."
+              }
+            ],
+            "cta": {
+              "label": "Explore Sustainable Range",
+              "href": "/packaging"
+            }
+          }
+        }
+      },
+      "CaseStudies": {
+        "variants": {
+          "PkgCaseStudies1": {
+            "eyebrow": "Case studies",
+            "title": "Packaging that moved the needle",
+            "highlight": "moved the needle",
+            "description": "Real brands, real numbers.",
+            "items": [
+              {
+                "slug": "bloom-skincare",
+                "brand": "Bloom Skincare",
+                "industry": "Cosmetics",
+                "kind": "gift-box",
+                "c1": "#ff9ab5",
+                "c2": "#ffc83d",
+                "tone": "rose",
+                "title": "Unboxing that lifted repeat orders by 31%",
+                "challenge": "A D2C skincare brand shipped in plain brown cartons and had no unboxing identity.",
+                "solution": "Rigid-lid mailers in blush art paper with gold foil and a recycled paper insert.",
+                "stats": [
+                  [
+                    "+31%",
+                    "Repeat orders"
+                  ],
+                  [
+                    "-18%",
+                    "Damage claims"
+                  ],
+                  [
+                    "100%",
+                    "Plastic-free"
+                  ]
+                ]
+              },
+              {
+                "slug": "brewhouse-coffee",
+                "brand": "Brewhouse Coffee",
+                "industry": "Food & Beverage",
+                "kind": "cup",
+                "c1": "#f6efe2",
+                "c2": "#ff6a2b",
+                "tone": "peach",
+                "title": "5 lakh compostable cups for a 40-outlet chain",
+                "challenge": "The chain wanted to drop plastic-lined cups without raising per-cup cost.",
+                "solution": "Water-based barrier cups with printed sleeves, delivered on call-off from our warehouse.",
+                "stats": [
+                  [
+                    "5L",
+                    "Cups / year"
+                  ],
+                  [
+                    "-9%",
+                    "Cost per cup"
+                  ],
+                  [
+                    "40",
+                    "Outlets served"
+                  ]
+                ]
+              },
+              {
+                "slug": "kisan-grains",
+                "brand": "Kisan Grains",
+                "industry": "Food",
+                "kind": "pouch",
+                "c1": "#2fa05a",
+                "c2": "#ffc83d",
+                "tone": "mint",
+                "title": "Stand-up pouches that doubled shelf visibility",
+                "challenge": "Unbranded sacks made premium rice and pulses look like commodities.",
+                "solution": "Matte pouches with a clear window, zip closure and a recipe QR on the back.",
+                "stats": [
+                  [
+                    "2×",
+                    "Shelf pull"
+                  ],
+                  [
+                    "+22%",
+                    "Price realised"
+                  ],
+                  [
+                    "18 mo",
+                    "Shelf life"
+                  ]
+                ]
+              },
+              {
+                "slug": "swift-cart",
+                "brand": "SwiftCart",
+                "industry": "E-commerce",
+                "kind": "shipping-box",
+                "c1": "#c89a62",
+                "c2": "#ff6a2b",
+                "tone": "sky",
+                "title": "Right-sized cartons cut shipping cost by 14%",
+                "challenge": "Oversized boxes and void fill were inflating freight and returns.",
+                "solution": "Eight right-sized corrugated formats, auto-erect on flat-pack, designed in our lab.",
+                "stats": [
+                  [
+                    "-14%",
+                    "Freight cost"
+                  ],
+                  [
+                    "-40%",
+                    "Void fill"
+                  ],
+                  [
+                    "8",
+                    "Box formats"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "PkgGallery1": {
+            "eyebrow": "Gallery",
+            "title": "A look at what leaves our plant",
+            "highlight": "what leaves our plant",
+            "description": "Boxes, bags, pouches and paper products in the colours of our clients.",
+            "categories": [
+              "All",
+              "Boxes",
+              "Bags & Labels",
+              "Paper",
+              "Food"
+            ],
+            "items": [
+              {
+                "title": "Corrugated mailers",
+                "category": "Boxes",
+                "kind": "mailer",
+                "c1": "#d9b078",
+                "c2": "#13203a",
+                "tone": "sky"
+              },
+              {
+                "title": "Rigid gift set",
+                "category": "Boxes",
+                "kind": "gift-box",
+                "c1": "#5b6ee1",
+                "c2": "#ffc83d",
+                "tone": "lilac"
+              },
+              {
+                "title": "Kraft carry bags",
+                "category": "Bags & Labels",
+                "kind": "paper-bag",
+                "c1": "#c89a62",
+                "c2": "#2fa05a",
+                "tone": "mint"
+              },
+              {
+                "title": "Spice pouches",
+                "category": "Bags & Labels",
+                "kind": "pouch",
+                "c1": "#ff7f6b",
+                "c2": "#ffffff",
+                "tone": "rose"
+              },
+              {
+                "title": "Premium notebooks",
+                "category": "Paper",
+                "kind": "notebook",
+                "c1": "#13203a",
+                "c2": "#ffc83d",
+                "tone": "lilac"
+              },
+              {
+                "title": "Roll labels",
+                "category": "Bags & Labels",
+                "kind": "stickers",
+                "c1": "#ff6a2b",
+                "c2": "#2fa05a",
+                "tone": "butter"
+              },
+              {
+                "title": "Café cups",
+                "category": "Food",
+                "kind": "cup",
+                "c1": "#f6efe2",
+                "c2": "#ff6a2b",
+                "tone": "peach"
+              },
+              {
+                "title": "Poster tubes",
+                "category": "Boxes",
+                "kind": "tube",
+                "c1": "#e8d2b0",
+                "c2": "#13203a",
+                "tone": "kraft"
+              },
+              {
+                "title": "Kraft rolls",
+                "category": "Paper",
+                "kind": "paper-roll",
+                "c1": "#c89a62",
+                "c2": "#13203a",
+                "tone": "kraft"
+              },
+              {
+                "title": "Pizza boxes",
+                "category": "Food",
+                "kind": "pizza-box",
+                "c1": "#c89a62",
+                "c2": "#e4521a",
+                "tone": "butter"
+              },
+              {
+                "title": "Brochure sets",
+                "category": "Paper",
+                "kind": "folder",
+                "c1": "#2fa05a",
+                "c2": "#ffc83d",
+                "tone": "mint"
+              },
+              {
+                "title": "Beverage cartons",
+                "category": "Food",
+                "kind": "carton",
+                "c1": "#7cc7ec",
+                "c2": "#13203a",
+                "tone": "sky"
+              }
+            ]
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "PkgTeam1": {
+            "eyebrow": "Our team",
+            "title": "The people who fold, cut and print",
+            "highlight": "fold, cut and print",
+            "description": "Designers, engineers and makers with 100+ combined years in paper.",
+            "members": [
+              {
+                "slug": "rajiv-khanna",
+                "name": "Rajiv Khanna",
+                "role": "Founder & Managing Director",
+                "image": "/img/p-elder.webp",
+                "bio": "Third-generation paper man. Started PackPro with one die-cutting machine in 2004.",
+                "quote": "Good packaging is invisible until it fails."
+              },
+              {
+                "slug": "meera-nair",
+                "name": "Meera Nair",
+                "role": "Head of Structural Design",
+                "image": "/img/p-glasses.webp",
+                "bio": "Packaging engineer with 14 years of dieline and drop-test experience.",
+                "quote": "Every millimetre of board should earn its place."
+              },
+              {
+                "slug": "arjun-shah",
+                "name": "Arjun Shah",
+                "role": "Plant Operations Head",
+                "image": "/img/p-man1.webp",
+                "bio": "Runs our 90,000 sq ft Vapi plant and its print and converting lines.",
+                "quote": "Consistency beats speed, then speed follows."
+              },
+              {
+                "slug": "ananya-iyer",
+                "name": "Ananya Iyer",
+                "role": "Creative Director",
+                "image": "/img/p-smile.webp",
+                "bio": "Leads brand and artwork. Previously designed for global FMCG brands.",
+                "quote": "Unboxing is the last ad you run."
+              },
+              {
+                "slug": "sana-khan",
+                "name": "Sana Khan",
+                "role": "Sustainability Lead",
+                "image": "/img/p-woman3.webp",
+                "bio": "Runs FSC®, recycled-content and footprint programmes for our clients.",
+                "quote": "The best box is the one that can be a box again."
+              },
+              {
+                "slug": "karan-mehta",
+                "name": "Karan Mehta",
+                "role": "Head of Key Accounts",
+                "image": "/img/p-man2.webp",
+                "bio": "Looks after our 120+ enterprise and D2C accounts across India.",
+                "quote": "We win by being easy to work with."
+              },
+              {
+                "slug": "devika-rao",
+                "name": "Devika Rao",
+                "role": "Quality & Compliance",
+                "image": "/img/p-woman4.webp",
+                "bio": "Owns food-safety, GMP and ISO audits for every dispatch.",
+                "quote": "Quality is a habit, not a department."
+              },
+              {
+                "slug": "imran-sheikh",
+                "name": "Imran Sheikh",
+                "role": "Supply Chain Manager",
+                "image": "/img/p-man3.webp",
+                "bio": "Manages sourcing, warehousing and pan-India delivery.",
+                "quote": "On time, every time, is the whole job."
+              }
+            ]
+          }
+        }
+      },
+      "Awards": {
+        "variants": {
+          "PkgAwards1": {
+            "eyebrow": "Certificates",
+            "title": "Standards we are audited against",
+            "highlight": "audited against",
+            "description": "Independent audits, every year.",
+            "items": [
+              {
+                "title": "FSC® Chain of Custody",
+                "org": "Forest Stewardship Council",
+                "year": "2021",
+                "icon": "Leaf",
+                "tone": "mint"
+              },
+              {
+                "title": "ISO 9001:2015",
+                "org": "Quality Management",
+                "year": "2019",
+                "icon": "BadgeCheck",
+                "tone": "sky"
+              },
+              {
+                "title": "BRCGS Packaging Materials",
+                "org": "Food-safety standard",
+                "year": "2022",
+                "icon": "ShieldCheck",
+                "tone": "butter"
+              },
+              {
+                "title": "ISO 14001 Environmental",
+                "org": "Environment Management",
+                "year": "2020",
+                "icon": "Recycle",
+                "tone": "mint"
+              },
+              {
+                "title": "Packaging Excellence Award",
+                "org": "Indian Institute of Packaging",
+                "year": "2024",
+                "icon": "Award",
+                "tone": "peach"
+              },
+              {
+                "title": "Best Sustainable Packaging",
+                "org": "PackTech India",
+                "year": "2025",
+                "icon": "Star",
+                "tone": "lilac"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "PkgTestimonials1": {
+            "eyebrow": "Testimonials",
+            "title": "What our clients say",
+            "highlight": "clients say",
+            "items": [
+              {
+                "name": "Priya Menon",
+                "role": "Founder, Bloom Skincare",
+                "image": "/img/p-woman5.webp",
+                "rating": 5,
+                "quote": "Our unboxing videos went viral because of the box. PackPro nailed the colour, the foil and the fit on the first sample."
+              },
+              {
+                "name": "Rohan Desai",
+                "role": "Ops Head, SwiftCart",
+                "image": "/img/p-man4.webp",
+                "rating": 5,
+                "quote": "The right-sized cartons cut our freight bill by 14%. Their team redesigned eight formats in a week."
+              },
+              {
+                "name": "Aisha Qureshi",
+                "role": "COO, Brewhouse Coffee",
+                "image": "/img/p-woman6.webp",
+                "rating": 5,
+                "quote": "Five lakh cups, zero stock-outs. The call-off warehousing is the reason we never worry about supply."
+              },
+              {
+                "name": "Vikram Joshi",
+                "role": "Procurement, Kisan Grains",
+                "image": "/img/p-redhead.webp",
+                "rating": 5,
+                "quote": "Our pouches look like a national brand now. Colour matching was spot-on across three SKUs."
+              },
+              {
+                "name": "Neha Kapoor",
+                "role": "Brand Manager, Aurelia Gifting",
+                "image": "/img/p-glasses.webp",
+                "rating": 5,
+                "quote": "The hand-finished rigid boxes are gorgeous, and the free prototypes meant no surprises at delivery."
+              },
+              {
+                "name": "Sandeep Rao",
+                "role": "Director, Printwell Press",
+                "image": "/img/p-man1.webp",
+                "rating": 4,
+                "quote": "Reliable paper supply at honest prices. Deliveries land when they say they will."
+              }
+            ]
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "PkgBlog1": {
+            "eyebrow": "Latest from the blog",
+            "title": "Packaging know-how, in plain words",
+            "highlight": "plain words",
+            "cta": {
+              "label": "All articles",
+              "href": "/blog"
+            },
+            "readMore": "Read article",
+            "categories": [
+              "All",
+              "Guides",
+              "Sustainability",
+              "Design"
+            ],
+            "items": [
+              {
+                "slug": "choose-the-right-corrugated-flute",
+                "title": "How to choose the right corrugated flute",
+                "category": "Guides",
+                "date": "2026-05-14",
+                "read": "6 min",
+                "kind": "shipping-box",
+                "c1": "#c89a62",
+                "c2": "#ff6a2b",
+                "tone": "peach",
+                "excerpt": "E, B or C? A quick guide to flute profiles, strength and print quality.",
+                "author": "Meera Nair",
+                "body": [
+                  {
+                    "type": "p",
+                    "text": "Flute is the wavy layer inside corrugated board, and it decides how your box feels, stacks and prints. Pick the wrong one and you either overspend or crush your products in transit."
+                  },
+                  {
+                    "type": "h",
+                    "text": "The three flutes you will meet"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "E flute (1.5 mm): thin, smooth and great for printed mailers and retail boxes.",
+                      "B flute (3 mm): the all-rounder for shipping cartons and good stacking.",
+                      "C flute (4 mm): thick and strong, the default for heavy-duty shipping."
+                    ]
+                  },
+                  {
+                    "type": "quote",
+                    "text": "Start with the product weight, then the shipping lane, and only then pick the board.",
+                    "cite": "Meera Nair, Head of Structural Design"
+                  },
+                  {
+                    "type": "p",
+                    "text": "When in doubt, ask for a free sample kit. Holding the boards in your hand tells you more than a spec sheet."
+                  }
+                ]
+              },
+              {
+                "slug": "plastic-free-packaging-swaps",
+                "title": "7 plastic-free swaps that cost nothing extra",
+                "category": "Sustainability",
+                "date": "2026-04-22",
+                "read": "5 min",
+                "kind": "paper-bag",
+                "c1": "#c89a62",
+                "c2": "#2fa05a",
+                "tone": "mint",
+                "excerpt": "Small changes that remove plastic without raising your per-unit cost.",
+                "author": "Sana Khan",
+                "body": [
+                  {
+                    "type": "p",
+                    "text": "Going plastic-free does not have to mean paying more. These swaps worked for our clients without adding cost."
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Paper tape instead of plastic tape",
+                      "Honeycomb paper wrap instead of bubble wrap",
+                      "Paper padded mailers instead of poly mailers",
+                      "Moulded pulp inserts instead of foam",
+                      "Water-based inks and coatings",
+                      "Kraft void-fill instead of air pillows",
+                      "Compostable labels"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "Start with one swap and measure. Most brands go fully plastic-free within a year."
+                  }
+                ]
+              },
+              {
+                "slug": "unboxing-design-that-sells",
+                "title": "Unboxing design that actually sells",
+                "category": "Design",
+                "date": "2026-03-30",
+                "read": "7 min",
+                "kind": "gift-box",
+                "c1": "#5b6ee1",
+                "c2": "#ffc83d",
+                "tone": "lilac",
+                "excerpt": "Colour, texture and the 10-second reveal: how to design a box people film.",
+                "author": "Ananya Iyer",
+                "body": [
+                  {
+                    "type": "p",
+                    "text": "An unboxing is a ten-second story. The first look, the lift of the lid, the smell, the feel of the paper: each is a chance to say who you are."
+                  },
+                  {
+                    "type": "h",
+                    "text": "Three principles"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Colour first: a bold interior beats a plain one.",
+                      "One surprise: a hidden message, a card, a pop of foil.",
+                      "Feel matters: soft-touch and textured paper read as premium."
+                    ]
+                  },
+                  {
+                    "type": "quote",
+                    "text": "Unboxing is the last ad you run.",
+                    "cite": "Ananya Iyer, Creative Director"
+                  },
+                  {
+                    "type": "p",
+                    "text": "Start with the interior. It costs little and photographs well."
+                  }
+                ]
+              },
+              {
+                "slug": "right-sizing-saves-freight",
+                "title": "Right-size your boxes, save 14% on freight",
+                "category": "Guides",
+                "date": "2026-03-08",
+                "read": "5 min",
+                "kind": "box-stack",
+                "c1": "#c89a62",
+                "c2": "#ff6a2b",
+                "tone": "sky",
+                "excerpt": "Shipping air is expensive. Here is how to audit your box sizes.",
+                "author": "Karan Mehta",
+                "body": [
+                  {
+                    "type": "p",
+                    "text": "Courier rates use dimensional weight, so a box that is too big costs more even when it is light. Right-sizing is the easiest saving in logistics."
+                  },
+                  {
+                    "type": "h",
+                    "text": "A 3-step audit"
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Pull your top 20 SKUs and their dimensions",
+                      "Group them into 4–8 box sizes",
+                      "Test fill and drop with prototypes"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "Most brands cut freight 10–15% and reduce void fill by a third."
+                  }
+                ]
+              },
+              {
+                "slug": "fsc-certified-paper-explained",
+                "title": "FSC® certified paper, explained simply",
+                "category": "Sustainability",
+                "date": "2026-02-17",
+                "read": "4 min",
+                "kind": "ream",
+                "c1": "#2fa05a",
+                "c2": "#ffc83d",
+                "tone": "mint",
+                "excerpt": "What the FSC® logo really means, and how to put it on your packaging.",
+                "author": "Sana Khan",
+                "body": [
+                  {
+                    "type": "p",
+                    "text": "The FSC® label means the fibre in your paper comes from responsibly managed forests. But there are three label types, and each says something different."
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "FSC® 100%: all fibre from FSC®-certified forests",
+                      "FSC® Mix: a mix of certified, recycled and controlled fibre",
+                      "FSC® Recycled: post-consumer recycled content"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "We help you choose the label and apply for a licence to print it on your pack."
+                  }
+                ]
+              },
+              {
+                "slug": "label-printing-roll-vs-sheet",
+                "title": "Roll or sheet labels? Pick in 60 seconds",
+                "category": "Guides",
+                "date": "2026-01-29",
+                "read": "4 min",
+                "kind": "stickers",
+                "c1": "#ff6a2b",
+                "c2": "#2fa05a",
+                "tone": "butter",
+                "excerpt": "A simple way to decide between roll and sheet labels for your product.",
+                "author": "Arjun Shah",
+                "body": [
+                  {
+                    "type": "p",
+                    "text": "If you apply labels by machine, choose rolls. If you stick them by hand in small batches, sheets are friendlier and cheaper at low volumes."
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Rolls: best above 5,000 labels, machine-applied",
+                      "Sheets: best below 1,000 labels, hand-applied",
+                      "Both: available waterproof, in any shape"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "Not sure? Send us a photo of your pack and we will recommend."
+                  }
+                ]
+              },
+              {
+                "slug": "recycled-vs-virgin-kraft-paper",
+                "title": "Recycled or virgin kraft? What actually changes",
+                "category": "Sustainability",
+                "date": "2025-12-10",
+                "read": "5 min",
+                "kind": "paper-roll",
+                "c1": "#c89a62",
+                "c2": "#2fa05a",
+                "tone": "mint",
+                "excerpt": "Strength, look and cost compared, so you can pick the greener paper without guessing.",
+                "author": "Sana Khan",
+                "body": [
+                  {
+                    "type": "p",
+                    "text": "Virgin kraft uses long fibres and is the strongest option for heavy loads. Recycled kraft has shorter fibres, a slightly speckled look and a lower footprint, and it is fine for most retail and food-service packs."
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Virgin kraft: best for heavy, wet or stacked loads",
+                      "Recycled kraft: best for retail bags, wraps and mailers",
+                      "Both can carry FSC or recycled-content claims"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "Tell us what your pack carries and we will suggest the lightest paper that still passes your drop test."
+                  }
+                ]
+              },
+              {
+                "slug": "foil-spot-uv-emboss-finishes",
+                "title": "Foil, spot UV or emboss: which pays off?",
+                "category": "Design",
+                "date": "2025-11-18",
+                "read": "5 min",
+                "kind": "folder",
+                "c1": "#13203a",
+                "c2": "#ffc83d",
+                "tone": "lilac",
+                "excerpt": "Three premium finishes explained in plain words, with when each one is worth paying for.",
+                "author": "Ananya Iyer",
+                "body": [
+                  {
+                    "type": "p",
+                    "text": "Premium finishes make a pack feel expensive, but each one works best in a different place. Use one, not all three, and put it where a hand or an eye lands first."
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Foil: logos and short lines, strongest shine",
+                      "Spot UV: gloss on matt, great for patterns and photos",
+                      "Emboss: texture you feel, ideal for names and borders"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "Send us your artwork and we will mock up all three on a printed sample before you decide."
+                  }
+                ]
+              },
+              {
+                "slug": "kraft-vs-white-pack-brand-look",
+                "title": "Kraft or white: which pack suits your brand?",
+                "category": "Design",
+                "date": "2025-10-26",
+                "read": "4 min",
+                "kind": "envelope",
+                "c1": "#c89a62",
+                "c2": "#ffffff",
+                "tone": "rose",
+                "excerpt": "Natural kraft and clean white send very different signals. Here is how to choose.",
+                "author": "Karan Mehta",
+                "body": [
+                  {
+                    "type": "p",
+                    "text": "Kraft reads as natural, handmade and honest. White reads as clean, modern and premium. Neither is better; the right one depends on who opens the box and what is inside."
+                  },
+                  {
+                    "type": "list",
+                    "items": [
+                      "Kraft: food, organic, craft and eco-led brands",
+                      "White: beauty, tech, fashion and gifting",
+                      "Mixed: white print on kraft gives the best of both"
+                    ]
+                  },
+                  {
+                    "type": "p",
+                    "text": "Not sure? Ask for a free sample in both and compare them in your hands."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "PkgFaq1": {
+            "eyebrow": "FAQ & answers",
+            "title": "Get your every question answered",
+            "highlight": "every question",
+            "description": "Quick answers about ordering, design, materials and delivery.",
+            "cta": {
+              "label": "Still curious? Talk to us",
+              "href": "/contact"
+            },
+            "groups": [
+              {
+                "title": "Ordering",
+                "items": [
+                  {
+                    "q": "What is your minimum order quantity?",
+                    "a": "It depends on the product: as low as 100 for notebooks and brochures and 300–500 for most boxes. Digital printing makes short runs affordable."
+                  },
+                  {
+                    "q": "Can I get a quote without artwork?",
+                    "a": "Yes. Share the product size and quantity and we will quote with a standard dieline, then our designers create artwork with you."
+                  },
+                  {
+                    "q": "How fast can you deliver?",
+                    "a": "Standard turnaround is 5–15 working days depending on the product. Rush orders in 3–4 days are available for selected items."
+                  },
+                  {
+                    "q": "Do you deliver across India?",
+                    "a": "Yes, we ship pan-India and offer call-off storage so you can release stock in batches."
+                  }
+                ]
+              },
+              {
+                "title": "Design & Samples",
+                "items": [
+                  {
+                    "q": "Do you provide dielines?",
+                    "a": "Every order includes a free dieline. You own it and can reuse it at any time."
+                  },
+                  {
+                    "q": "Can I see a sample before ordering?",
+                    "a": "Yes. A white sample is ready in 24 hours and a printed digital prototype in 48 hours. A swatch kit is free."
+                  },
+                  {
+                    "q": "Which file formats do you accept?",
+                    "a": "Print-ready PDF, AI, PSD and INDD. We also accept high-resolution PNG logos and will rebuild the artwork if needed."
+                  },
+                  {
+                    "q": "Can you match my brand colours?",
+                    "a": "Yes, we match to Pantone references and send a colour-managed proof before every run."
+                  }
+                ]
+              },
+              {
+                "title": "Materials & Sustainability",
+                "items": [
+                  {
+                    "q": "Is your packaging recyclable?",
+                    "a": "Our paper and board products are 100% recyclable. We offer FSC®-certified and recycled-content grades on request."
+                  },
+                  {
+                    "q": "Are your inks food-safe?",
+                    "a": "We use water-based and soy-based inks, and food-contact packaging is made on dedicated, certified lines."
+                  },
+                  {
+                    "q": "Can you replace our plastic packaging?",
+                    "a": "In most cases, yes. Our sustainable sourcing team audits your pack and suggests paper-based swaps."
+                  },
+                  {
+                    "q": "Do you test strength?",
+                    "a": "We test burst strength, edge crush and drop performance, and can provide a test report with your order."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Timeline": {
+        "variants": {
+          "PkgTimeline1": {
+            "eyebrow": "Our journey",
+            "title": "From one machine to 120 brands",
+            "highlight": "120 brands",
+            "items": [
+              {
+                "year": "2004",
+                "title": "One machine, one shed",
+                "text": "Rajiv Khanna opens PackPro with a single die-cutting machine in Vapi."
+              },
+              {
+                "year": "2009",
+                "title": "First corrugation line",
+                "text": "We start making our own corrugated board and serve our first 50 clients."
+              },
+              {
+                "year": "2014",
+                "title": "Digital printing arrives",
+                "text": "Short-run digital lines make custom packaging affordable for startups."
+              },
+              {
+                "year": "2019",
+                "title": "ISO and food-safe lines",
+                "text": "ISO 9001 certified, with a dedicated food-contact plant."
+              },
+              {
+                "year": "2022",
+                "title": "FSC® and plastic-free range",
+                "text": "FSC® chain of custody and a full plastic-free product family launch."
+              },
+              {
+                "year": "2026",
+                "title": "120+ brands, pan-India",
+                "text": "A 90,000 sq ft plant, two warehouses and 120+ active brand partners."
+              }
+            ]
+          }
+        }
+      },
+      "Values": {
+        "variants": {
+          "PkgValues1": {
+            "eyebrow": "What guides us",
+            "title": "Our core values",
+            "items": [
+              {
+                "icon": "Recycle",
+                "title": "Planet-first materials",
+                "text": "Recycled, FSC® and plastic-free options are our default, not an upgrade.",
+                "tone": "mint"
+              },
+              {
+                "icon": "Ruler",
+                "title": "Engineered, not guessed",
+                "text": "Every box is tested for fit, strength and shipping before it is printed.",
+                "tone": "sky"
+              },
+              {
+                "icon": "Zap",
+                "title": "Fast, honest turnaround",
+                "text": "Clear timelines, free samples in 24–48 hours and no surprises.",
+                "tone": "butter"
+              },
+              {
+                "icon": "Palette",
+                "title": "Craft you can feel",
+                "text": "Colour-true print and hand finishing that makes your brand tactile.",
+                "tone": "rose"
+              },
+              {
+                "icon": "Headphones",
+                "title": "People who pick up",
+                "text": "A named account manager and real replies within a working day.",
+                "tone": "lilac"
+              },
+              {
+                "icon": "ShieldCheck",
+                "title": "Certified quality",
+                "text": "ISO, FSC® and BRCGS-audited plants with batch traceability.",
+                "tone": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "Mission": {
+        "variants": {
+          "PkgMission1": {
+            "mission": {
+              "eyebrow": "Our mission",
+              "title": "Make great packaging simple, fast and kind to the planet.",
+              "text": "We want every business, big or small, to have packaging that protects its product, tells its story and can be recycled, without a long wait or a big minimum."
+            },
+            "vision": {
+              "eyebrow": "Our vision",
+              "title": "A world where every pack goes back to being paper.",
+              "text": "By 2030, we aim for 100% of our products to be plastic-free, FSC® or recycled, and designed for recycling."
+            }
+          }
+        }
+      },
+      "WhyChoose": {
+        "variants": {
+          "PkgWhyChoose1": {
+            "eyebrow": "Why choose us",
+            "title": "Six reasons brands stay with PackPro",
+            "highlight": "stay with PackPro",
+            "description": "Quality, speed and a team that picks up the phone.",
+            "items": [
+              {
+                "icon": "Factory",
+                "title": "In-house plant",
+                "text": "Design, print, convert and finish under one 90,000 sq ft roof, with no middlemen.",
+                "tone": "sky"
+              },
+              {
+                "icon": "PackageOpen",
+                "title": "Samples in 24 hours",
+                "text": "Hold a white sample tomorrow and a printed prototype in two days.",
+                "tone": "peach"
+              },
+              {
+                "icon": "Leaf",
+                "title": "FSC® and plastic-free",
+                "text": "Certified boards, recycled liners and paper-based swaps for plastic.",
+                "tone": "mint"
+              },
+              {
+                "icon": "Printer",
+                "title": "Short runs welcome",
+                "text": "Digital printing from 100 pieces, with the same colour-managed quality as big runs.",
+                "tone": "butter"
+              },
+              {
+                "icon": "Truck",
+                "title": "Pan-India delivery",
+                "text": "Dispatch from Vapi and Bengaluru, with call-off storage to suit your cash flow.",
+                "tone": "lilac"
+              },
+              {
+                "icon": "Headphones",
+                "title": "Dedicated support",
+                "text": "One account manager, one WhatsApp group and replies within a working day.",
+                "tone": "rose"
+              }
+            ]
+          }
+        }
+      },
+      "QuoteForm": {
+        "variants": {
+          "PkgQuoteForm1": {
+            "eyebrow": "Get a quote",
+            "title": "Tell us what you pack",
+            "highlight": "what you pack",
+            "text": "Share a few details and a packaging expert will reply within 24 hours with pricing and a free dieline.",
+            "form": {
+              "fields": {
+                "name": "Full name",
+                "email": "Email",
+                "phone": "Phone number",
+                "company": "Company",
+                "product": "Product interested in",
+                "qty": "Quantity",
+                "size": "Size (L × W × H, mm)",
+                "message": "Anything else we should know?"
+              },
+              "submit": "Send my quote request",
+              "errors": {
+                "required": "This field is required",
+                "email": "Enter a valid email"
+              }
+            },
+            "products": [
+              "Corrugated Shipping Boxes",
+              "E-commerce Mailer Boxes",
+              "Rigid Gift Boxes",
+              "Pizza & Bakery Boxes",
+              "Kraft Paper Bags",
+              "Stand-up Pouches",
+              "Mailer Tubes",
+              "Labels & Stickers",
+              "Paper Cups & Sleeves",
+              "Food & Beverage Cartons",
+              "Master & Bulk Cartons",
+              "Kraft Paper Rolls",
+              "Copier & Office Paper",
+              "Custom Notebooks & Diaries",
+              "Envelopes & Paper Mailers",
+              "Brochures & Catalogues",
+              "Specialty & Art Paper"
+            ],
+            "perks": [
+              {
+                "icon": "Headphones",
+                "label": "Reply in 24 hours"
+              },
+              {
+                "icon": "Ruler",
+                "label": "Free dieline"
+              },
+              {
+                "icon": "PackageOpen",
+                "label": "Free sample"
+              },
+              {
+                "icon": "ShieldCheck",
+                "label": "No obligation"
+              }
+            ]
+          }
+        }
+      },
+      "SampleKit": {
+        "variants": {
+          "PkgSampleKit1": {
+            "eyebrow": "Free sample kit",
+            "title": "Hold the board before you buy it",
+            "highlight": "before you buy it",
+            "text": "Our kit puts real board and paper in your hands, so you can judge strength, colour and finish yourself.",
+            "includes": [
+              {
+                "icon": "Layers",
+                "title": "12 board swatches",
+                "text": "Kraft, corrugated, greyboard and SBS in different weights."
+              },
+              {
+                "icon": "Palette",
+                "title": "Finish samples",
+                "text": "Foil, emboss, matte, gloss and spot UV on real stock."
+              },
+              {
+                "icon": "PackageOpen",
+                "title": "A mini mock-up",
+                "text": "A folded sample box in the size closest to yours."
+              },
+              {
+                "icon": "FileText",
+                "title": "Spec guide",
+                "text": "A pocket guide to flutes, GSM and print methods."
+              }
+            ],
+            "form": {
+              "fields": {
+                "name": "Full name",
+                "email": "Email",
+                "phone": "Phone",
+                "address": "Delivery address",
+                "industry": "Industry"
+              },
+              "submit": "Send me the kit",
+              "errors": {
+                "required": "This field is required",
+                "email": "Enter a valid email"
+              }
+            },
+            "industries": [
+              "E-commerce & D2C",
+              "Food & Bakery",
+              "Cosmetics & Beauty",
+              "Apparel & Fashion",
+              "Pharma & Health",
+              "Electronics",
+              "Gifting & Luxury",
+              "Publishing & Education"
+            ]
+          }
+        }
+      },
+      "ContactFormContent": {
+        "variants": {
+          "PkgContactForm1": {
+            "eyebrow": "Get in touch",
+            "title": "Drop us a line",
+            "highlight": "a line",
+            "text": "Have a question or ready to start? Fill the form and our team will get back to you shortly.",
+            "cards": [
+              {
+                "icon": "Phone",
+                "title": "Call us",
+                "text": "+1 00000 00000",
+                "sub": "",
+                "href": "tel:+100000000000",
+                "tone": "rose"
+              },
+              {
+                "icon": "Mail",
+                "title": "Email us",
+                "text": "info@xyz.com",
+                "sub": "We reply within 24 hours",
+                "href": "mailto:info@xyz.com",
+                "tone": "sky"
+              },
+              {
+                "icon": "MapPin",
+                "title": "Visit the plant",
+                "text": "245 W 17th Street, New York, NY 10011, USA",
+                "sub": "By appointment",
+                "tone": "butter"
+              }
+            ],
+            "why": [
+              {
+                "icon": "Headphones",
+                "title": "Quick response",
+                "text": "We reply within 24 hours"
+              },
+              {
+                "icon": "FileText",
+                "title": "Free quote",
+                "text": "Best pricing for your requirement"
+              },
+              {
+                "icon": "ShieldCheck",
+                "title": "Expert support",
+                "text": "Packaging engineers on call"
+              },
+              {
+                "icon": "Sparkles",
+                "title": "Custom solutions",
+                "text": "Made to fit your product"
+              }
+            ],
+            "form": {
+              "fields": {
+                "name": "Your name",
+                "email": "Email",
+                "phone": "Phone",
+                "service": "Interested in",
+                "message": "Your message"
+              },
+              "submit": "Send message",
+              "errors": {
+                "required": "This field is required",
+                "email": "Enter a valid email"
+              },
+              "services": [
+                "Packaging",
+                "Paper products",
+                "Custom design",
+                "Samples",
+                "Other"
+              ]
+            }
+          }
+        }
+      },
+      "PrivacyPolicy": {
+        "variants": {
+          "PkgPrivacy1": {
+            "title": "Privacy Policy",
+            "updated": "1 June 2026",
+            "blocks": [
+              {
+                "heading": "1. Overview",
+                "text": "This page explains how PackPro Packaging & Paper handles personal information you share with us. It is sample text for this demo website; replace it with your own legal wording before going live."
+              },
+              {
+                "heading": "2. What we collect",
+                "text": "Contact details you give us in forms (name, company, email, phone), the product and quantity you enquire about, and artwork files you upload for quotes."
+              },
+              {
+                "heading": "3. How we use it",
+                "text": "To prepare quotes, produce samples, deliver orders and keep you informed about your project. We do not sell your information to third parties."
+              },
+              {
+                "heading": "4. Quotes and orders",
+                "text": "Quotes are valid for 15 days. Production starts after artwork and sample approval, and a standard advance. Delivery timelines run from approval."
+              },
+              {
+                "heading": "5. Your rights",
+                "text": "You can ask to see, correct or delete the information we hold about you at any time by writing to our team."
+              },
+              {
+                "heading": "6. Contact",
+                "text": "Questions? Email info@xyz.com or write to 245 W 17th Street, New York, NY 10011, USA."
+              }
+            ]
+          }
+        }
+      },
+      "Terms": {
+        "variants": {
+          "PkgTerms1": {
+            "title": "Terms & Conditions",
+            "updated": "1 June 2026",
+            "blocks": [
+              {
+                "heading": "1. Overview",
+                "text": "This page explains how PackPro Packaging & Paper handles orders, quotes and use of our website. It is sample text for this demo website; replace it with your own legal wording before going live."
+              },
+              {
+                "heading": "2. What we collect",
+                "text": "Contact details you give us in forms (name, company, email, phone), the product and quantity you enquire about, and artwork files you upload for quotes."
+              },
+              {
+                "heading": "3. How we use it",
+                "text": "To prepare quotes, produce samples, deliver orders and keep you informed about your project. We do not sell your information to third parties."
+              },
+              {
+                "heading": "4. Quotes and orders",
+                "text": "Quotes are valid for 15 days. Production starts after artwork and sample approval, and a standard advance. Delivery timelines run from approval."
+              },
+              {
+                "heading": "5. Your rights",
+                "text": "You can ask to see, correct or delete the information we hold about you at any time by writing to our team."
+              },
+              {
+                "heading": "6. Contact",
+                "text": "Questions? Email info@xyz.com or write to 245 W 17th Street, New York, NY 10011, USA."
+              }
+            ]
+          }
+        }
+      },
+      "Sitemap": {
+        "variants": {
+          "PkgSitemap1": {
+            "groups": [
+              {
+                "title": "Company",
+                "links": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "About Us",
+                    "href": "/aboutus"
+                  },
+                  {
+                    "label": "Mission & Values",
+                    "href": "/MissionVision"
+                  },
+                  {
+                    "label": "Why Choose Us",
+                    "href": "/whyChooseUs"
+                  },
+                  {
+                    "label": "Team",
+                    "href": "/ourTeam"
+                  },
+                  {
+                    "label": "Awards",
+                    "href": "/awards"
+                  },
+                  {
+                    "label": "Gallery",
+                    "href": "/gallery"
+                  }
+                ]
+              },
+              {
+                "title": "Products",
+                "links": [
+                  {
+                    "label": "Packaging",
+                    "href": "/packaging"
+                  },
+                  {
+                    "label": "Paper Products",
+                    "href": "/paper"
+                  },
+                  {
+                    "label": "Materials Guide",
+                    "href": "/materials"
+                  },
+                  {
+                    "label": "Industries",
+                    "href": "/industries"
+                  },
+                  {
+                    "label": "Sample Kit",
+                    "href": "/sampleKit"
+                  },
+                  {
+                    "label": "Corrugated Shipping Boxes",
+                    "href": "/product/corrugated-shipping-boxes"
+                  },
+                  {
+                    "label": "E-commerce Mailer Boxes",
+                    "href": "/product/e-commerce-mailer-boxes"
+                  },
+                  {
+                    "label": "Rigid Gift Boxes",
+                    "href": "/product/rigid-gift-boxes"
+                  },
+                  {
+                    "label": "Pizza & Bakery Boxes",
+                    "href": "/product/food-pizza-boxes"
+                  },
+                  {
+                    "label": "Kraft Paper Bags",
+                    "href": "/product/kraft-paper-bags"
+                  },
+                  {
+                    "label": "Stand-up Pouches",
+                    "href": "/product/stand-up-pouches"
+                  },
+                  {
+                    "label": "Mailer Tubes",
+                    "href": "/product/mailer-tubes"
+                  },
+                  {
+                    "label": "Labels & Stickers",
+                    "href": "/product/labels-and-stickers"
+                  },
+                  {
+                    "label": "Paper Cups & Sleeves",
+                    "href": "/product/paper-cups"
+                  },
+                  {
+                    "label": "Food & Beverage Cartons",
+                    "href": "/product/juice-and-milk-cartons"
+                  },
+                  {
+                    "label": "Master & Bulk Cartons",
+                    "href": "/product/heavy-duty-master-cartons"
+                  },
+                  {
+                    "label": "Kraft Paper Rolls",
+                    "href": "/product/kraft-paper-rolls"
+                  },
+                  {
+                    "label": "Copier & Office Paper",
+                    "href": "/product/copier-and-office-paper"
+                  },
+                  {
+                    "label": "Custom Notebooks & Diaries",
+                    "href": "/product/custom-notebooks"
+                  },
+                  {
+                    "label": "Envelopes & Paper Mailers",
+                    "href": "/product/envelopes-and-mailers"
+                  },
+                  {
+                    "label": "Brochures & Catalogues",
+                    "href": "/product/brochures-and-catalogues"
+                  },
+                  {
+                    "label": "Specialty & Art Paper",
+                    "href": "/product/specialty-art-paper"
+                  }
+                ]
+              },
+              {
+                "title": "Services",
+                "links": [
+                  {
+                    "label": "All Services",
+                    "href": "/service"
+                  },
+                  {
+                    "label": "Our Process",
+                    "href": "/ourProcess"
+                  },
+                  {
+                    "label": "Sustainability",
+                    "href": "/sustainability"
+                  },
+                  {
+                    "label": "Case Studies",
+                    "href": "/caseStudies"
+                  },
+                  {
+                    "label": "Structural Design",
+                    "href": "/service/structural-design"
+                  },
+                  {
+                    "label": "Custom Printing",
+                    "href": "/service/custom-printing"
+                  },
+                  {
+                    "label": "Finishing & Embellishment",
+                    "href": "/service/finishing-embellishment"
+                  },
+                  {
+                    "label": "Sampling & Prototyping",
+                    "href": "/service/sampling-prototyping"
+                  },
+                  {
+                    "label": "Warehousing & Fulfilment",
+                    "href": "/service/warehousing-fulfilment"
+                  },
+                  {
+                    "label": "Sustainable Sourcing",
+                    "href": "/service/sustainable-sourcing"
+                  }
+                ]
+              },
+              {
+                "title": "Resources",
+                "links": [
+                  {
+                    "label": "Blog",
+                    "href": "/blog"
+                  },
+                  {
+                    "label": "FAQs",
+                    "href": "/faqs"
+                  },
+                  {
+                    "label": "Testimonials",
+                    "href": "/testimonials"
+                  },
+                  {
+                    "label": "Get a Quote",
+                    "href": "/getQuote"
+                  },
+                  {
+                    "label": "Contact",
+                    "href": "/contact"
+                  },
+                  {
+                    "label": "Privacy Policy",
+                    "href": "/privacyPolicy"
+                  },
+                  {
+                    "label": "Terms & Conditions",
+                    "href": "/termsConditions"
+                  },
+                  {
+                    "label": "How to choose the right corrugated flute",
+                    "href": "/blog/choose-the-right-corrugated-flute"
+                  },
+                  {
+                    "label": "7 plastic-free swaps that cost nothing extra",
+                    "href": "/blog/plastic-free-packaging-swaps"
+                  },
+                  {
+                    "label": "Unboxing design that actually sells",
+                    "href": "/blog/unboxing-design-that-sells"
+                  },
+                  {
+                    "label": "Right-size your boxes, save 14% on freight",
+                    "href": "/blog/right-sizing-saves-freight"
+                  },
+                  {
+                    "label": "FSC® certified paper, explained simply",
+                    "href": "/blog/fsc-certified-paper-explained"
+                  },
+                  {
+                    "label": "Roll or sheet labels? Pick in 60 seconds",
+                    "href": "/blog/label-printing-roll-vs-sheet"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ThankYouContent": {
+        "variants": {
+          "PkgThankYou1": {
+            "title": "Thank you!",
+            "text": "Your message is on its way to our team. A packaging expert will reply within one working day.",
+            "cta": {
+              "label": "Back to Home",
+              "href": "/"
+            },
+            "secondary": {
+              "label": "Browse Packaging",
+              "href": "/packaging"
+            }
+          }
+        }
+      }
+    }
+  }
+}
