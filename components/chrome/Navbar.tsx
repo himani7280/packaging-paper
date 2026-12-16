@@ -63,7 +63,7 @@ export default function Navbar() {
               <button aria-label="Open menu" onClick={() => setOpen(true)} className="grid h-11 w-11 place-items-center rounded-2xl bg-ink text-white lg:hidden"><Menu className="h-5 w-5" /></button>
             </div>
           </div>
-          <div aria-hidden className="h-[5px] w-full bg-[repeating-linear-gradient(135deg,#ff6a2b_0_14px,#ffc83d_14px_28px,#13203a_28px_42px)] opacity-90" />
+          <div aria-hidden className="h-[5px] w-full bg-[repeating-linear-gradient(135deg,#dc4a12_0_14px,#f0773a_14px_28px,#13203a_28px_42px)] opacity-90" />
         </div>
       </header>
 
@@ -76,7 +76,7 @@ export default function Navbar() {
             <div aria-hidden className="bg-dots-w pointer-events-none absolute inset-0 opacity-50" />
             <div className="relative flex min-h-full flex-col px-5 pb-6 pt-4">
               <div className="flex items-center justify-between">
-                <Image src="/logo-light.webp" alt={chrome.brandName} width={1200} height={357} className="h-10 w-auto" />
+                <Image src="/packpro-logo-light.webp" alt={chrome.brandName} width={1200} height={357} className="h-10 w-auto" />
                 <button aria-label="Close menu" onClick={() => setOpen(false)} className="grid h-11 w-11 place-items-center rounded-2xl bg-sun text-ink"><X className="h-5 w-5" /></button>
               </div>
               <nav className="mt-6 flex-1" aria-label="Mobile">

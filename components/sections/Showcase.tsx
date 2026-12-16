@@ -21,10 +21,6 @@ const twoLines = (label: string): string[] => {
 
 const T: Record<string, string> = { sky: "tone-sky", peach: "tone-peach", mint: "tone-mint", butter: "tone-butter", lilac: "tone-lilac", rose: "tone-rose", kraft: "tone-kraft" };
 
-const Pips = ({ n, color }: { n: number; color: string }) => (
-  <span className="flex gap-1">{[1, 2, 3, 4, 5].map((i) => <span key={i} className={`h-2.5 w-5 rounded-full ${i <= n ? color : "bg-ink/10"}`} />)}</span>
-);
-
 export function Materials({ limit }: { limit?: number }) {
   const m = content.materials;
   const items = limit ? m.items.slice(0, limit) : m.items;
@@ -34,16 +30,11 @@ export function Materials({ limit }: { limit?: number }) {
         <SectionHead eyebrow={m.eyebrow} title={m.title} highlight={m.highlight} description={m.description} />
         <Stagger className={`mt-12 grid gap-6 sm:grid-cols-2 ${limit ? "lg:grid-cols-4" : "lg:grid-cols-4"}`} stagger={0.08}>
           {items.map((x) => (
-            <StaggerItem key={x.name} className={`die-cut group relative flex flex-col rounded-[1.8rem] p-5 ${T[x.tone]} transition-transform duration-500 hover:-translate-y-2`}>
-              <div className="relative mx-auto aspect-square w-full overflow-hidden rounded-2xl"><Photo kind={x.kind} id={`material:${x.name}`} alt={x.name} sizes="(max-width:640px) 100vw, 25vw" className="transition-transform duration-700 group-hover:scale-110" /></div>
-              <h3 className="mt-2 flex items-center gap-2 text-xl"><Icon name={x.icon} className="h-5 w-5 text-tang" />{x.name}</h3>
-              <p className="mt-2 flex-1 text-sm text-ink/70">{x.desc}</p>
-              <dl className="mt-4 space-y-2 rounded-2xl bg-white/70 p-3 text-xs font-extrabold uppercase tracking-wide">
-                <div className="flex items-center justify-between"><dt>Strength</dt><Pips n={x.strength} color="bg-ink" /></div>
-                <div className="flex items-center justify-between"><dt>Print</dt><Pips n={x.print} color="bg-tang" /></div>
-                <div className="flex items-center justify-between"><dt>Eco</dt><Pips n={x.eco} color="bg-grass" /></div>
-              </dl>
-              <p className="mt-3 text-[12px] font-semibold text-ink/60">Best for: {x.uses}</p>
+            <StaggerItem key={x.name} className={`die-cut group relative flex flex-col rounded-[1.8rem] p-4 ${T[x.tone]} transition-transform duration-500 hover:-translate-y-2`}>
+              <div className="relative mx-auto aspect-[16/10] w-full overflow-hidden rounded-2xl"><Photo kind={x.kind} id={`material:${x.name}`} alt={x.name} sizes="(max-width:640px) 100vw, 25vw" className="transition-transform duration-700 group-hover:scale-110" /></div>
+              <h3 className="mt-3 flex items-start gap-2 text-lg leading-snug lg:text-base xl:text-lg"><Icon name={x.icon} className="mt-0.5 h-5 w-5 shrink-0 text-tang" /><span className="min-w-0">{x.name}</span></h3>
+              <p className="mt-1.5 flex-1 text-sm leading-snug text-ink/70">{x.desc}</p>
+              <p className="mt-2 text-[12px] font-semibold text-ink/60">Best for: {x.uses}</p>
             </StaggerItem>
           ))}
         </Stagger>

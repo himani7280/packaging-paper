@@ -15,7 +15,7 @@ export const viewport: Viewport = { themeColor: "#13203a" };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" style={fonts.variables as CSSProperties}>
+    <html lang="en" data-scroll-behavior="smooth" style={fonts.variables as CSSProperties}>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

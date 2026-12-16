@@ -254,7 +254,7 @@ function Scene({ kind, c1, c2, label }: { kind: ArtKind } & P) {
   }
 }
 
-export function Art({ kind, c1 = "#c89a62", c2 = "#ff6a2b", label, className = "" }: { kind: ArtKind; c1?: string; c2?: string; label?: string; className?: string }) {
+export function Art({ kind, c1 = "#c89a62", c2 = "#dc4a12", label, className = "" }: { kind: ArtKind; c1?: string; c2?: string; label?: string; className?: string }) {
   return (
     <svg viewBox="0 0 240 240" role="img" aria-label={label ?? kind} className={className}>
       <Scene kind={kind} c1={c1} c2={c2} label={label} />
