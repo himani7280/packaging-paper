@@ -22,10 +22,6 @@
                 "component": "PkgHomeHero1"
               },
               {
-                "key": "TapeMarquee",
-                "component": "PkgTapeMarquee1"
-              },
-              {
                 "key": "CategoryDuo",
                 "component": "PkgCategoryDuo1"
               },
@@ -96,10 +92,6 @@
                 "props": {
                   "limit": 4
                 }
-              },
-              {
-                "key": "TapeMarquee",
-                "component": "PkgTapeMarquee1"
               }
             ]
           },
@@ -157,10 +149,6 @@
                 "props": {
                   "limit": 4
                 }
-              },
-              {
-                "key": "TapeMarquee",
-                "component": "PkgTapeMarquee1"
               }
             ]
           },
@@ -181,10 +169,6 @@
                 "props": {
                   "limit": 4
                 }
-              },
-              {
-                "key": "TapeMarquee",
-                "component": "PkgTapeMarquee1"
               }
             ]
           },
