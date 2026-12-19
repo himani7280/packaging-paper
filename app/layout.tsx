@@ -6,8 +6,7 @@ import Navbar from "@/components/chrome/Navbar";
 import Footer from "@/components/chrome/Footer";
 import { BackToTop, ScrollProgress } from "@/components/chrome/Extras";
 import IconMotion from "@/components/chrome/IconMotion";
-import { chrome, fonts } from "@/lib/content";
-import { BODY_CLASS, HTML_CLASS } from "@/lib/globalStyles";
+import { chrome, fonts, BODY_CLASS, HTML_CLASS } from "@/data/site";
 
 export const metadata: Metadata = {
   title: { default: chrome.metadata.title, template: `%s | ${chrome.brandName}` },

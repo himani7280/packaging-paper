@@ -3,7 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Quote, Star } from "lucide-react";
 import { useEffect, useState } from "react";
-import { content } from "@/lib/content";
+import { content } from "@/data/site";
 import { Img } from "@/components/ui/Img";
 import { SectionHead } from "@/components/ui/Heading";
 import { Stagger, StaggerItem } from "@/components/ui/Reveal";

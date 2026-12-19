@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Photo } from "@/components/ui/Photo";
-import type { HeroData } from "@/lib/content";
+import type { HeroData } from "@/data/site";
 
 const CUT = "lg:[clip-path:polygon(16%_0,100%_0,100%_100%,0_100%)]";
 

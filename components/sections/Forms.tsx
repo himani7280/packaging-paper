@@ -1,4 +1,4 @@
-import { content } from "@/lib/content";
+import { content } from "@/data/site";
 import { Photo } from "@/components/ui/Photo";
 import { Icon } from "@/components/ui/Icon";
 import { EnvForm, type FieldSpec } from "@/components/ui/Form";

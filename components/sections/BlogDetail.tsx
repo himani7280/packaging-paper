@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight, Clock } from "lucide-react";
-import { content, formatDate, getPost } from "@/lib/content";
+import { content, formatDate, getPost } from "@/data/site";
 import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";
 

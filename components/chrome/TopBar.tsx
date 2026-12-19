@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Phone } from "lucide-react";
-import { chrome } from "@/lib/content";
+import { chrome } from "@/data/site";
 import { useScrolled } from "./useScrolled";
 import { Loop } from "@/components/ui/Loop";
 

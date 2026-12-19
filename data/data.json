@@ -437,9 +437,7 @@
               "title": "About Us",
               "subtitle": "Two decades of folding, cutting and printing",
               "parent": null,
-              "kind": "box-stack",
-              "c1": "#c89a62",
-              "c2": "#dc4a12"
+              "kind": "box-stack"
             },
             "MissionVision": {
               "title": "Mission & Values",
@@ -448,65 +446,49 @@
                 "label": "About",
                 "href": "/aboutus"
               },
-              "kind": "gift-box",
-              "c1": "#2c4276",
-              "c2": "#f0773a"
+              "kind": "gift-box"
             },
             "whyChooseUs": {
               "title": "Why Choose Us",
               "subtitle": "Six reasons 120+ brands stay with PackPro",
               "parent": null,
-              "kind": "mailer",
-              "c1": "#d9b078",
-              "c2": "#13203a"
+              "kind": "mailer"
             },
             "packaging": {
               "title": "Packaging",
               "subtitle": "Boxes, bags, pouches and labels made to measure",
               "parent": null,
-              "kind": "shipping-box",
-              "c1": "#c89a62",
-              "c2": "#dc4a12"
+              "kind": "shipping-box"
             },
             "paper": {
               "title": "Paper Products",
               "subtitle": "Kraft, copier, stationery and print",
               "parent": null,
-              "kind": "paper-roll",
-              "c1": "#c89a62",
-              "c2": "#13203a"
+              "kind": "paper-roll"
             },
             "service": {
               "title": "Our Services",
               "subtitle": "From first sketch to final delivery",
               "parent": null,
-              "kind": "pizza-box",
-              "c1": "#c89a62",
-              "c2": "#b83b0a"
+              "kind": "pizza-box"
             },
             "materials": {
               "title": "Materials Guide",
               "subtitle": "Board and paper, explained in plain words",
               "parent": null,
-              "kind": "ream",
-              "c1": "#2c4276",
-              "c2": "#f0773a"
+              "kind": "ream"
             },
             "industries": {
               "title": "Industries",
               "subtitle": "Packaging that fits how you sell",
               "parent": null,
-              "kind": "paper-bag",
-              "c1": "#c89a62",
-              "c2": "#2c4276"
+              "kind": "paper-bag"
             },
             "sustainability": {
               "title": "Sustainability",
               "subtitle": "Packaging that goes back to being paper",
               "parent": null,
-              "kind": "paper-bag",
-              "c1": "#c89a62",
-              "c2": "#2c4276"
+              "kind": "paper-bag"
             },
             "ourProcess": {
               "title": "Our Process",
@@ -515,33 +497,25 @@
                 "label": "Services",
                 "href": "/service"
               },
-              "kind": "carton",
-              "c1": "#8fa0c8",
-              "c2": "#13203a"
+              "kind": "carton"
             },
             "getQuote": {
               "title": "Get a Quote",
               "subtitle": "Tell us what you pack, get pricing in 24 hours",
               "parent": null,
-              "kind": "mailer",
-              "c1": "#d9b078",
-              "c2": "#13203a"
+              "kind": "mailer"
             },
             "sampleKit": {
               "title": "Free Sample Kit",
               "subtitle": "Hold the board before you buy it",
               "parent": null,
-              "kind": "folder",
-              "c1": "#2c4276",
-              "c2": "#f0773a"
+              "kind": "folder"
             },
             "caseStudies": {
               "title": "Case Studies",
               "subtitle": "Packaging projects that moved the needle",
               "parent": null,
-              "kind": "box-stack",
-              "c1": "#c89a62",
-              "c2": "#dc4a12"
+              "kind": "box-stack"
             },
             "awards": {
               "title": "Awards & Certificates",
@@ -550,17 +524,13 @@
                 "label": "About",
                 "href": "/aboutus"
               },
-              "kind": "stickers",
-              "c1": "#dc4a12",
-              "c2": "#2c4276"
+              "kind": "stickers"
             },
             "gallery": {
               "title": "Gallery",
               "subtitle": "A look at what leaves our plant",
               "parent": null,
-              "kind": "gift-box",
-              "c1": "#f09a6c",
-              "c2": "#f0773a"
+              "kind": "gift-box"
             },
             "ourTeam": {
               "title": "Our Team",
@@ -569,73 +539,55 @@
                 "label": "About",
                 "href": "/aboutus"
               },
-              "kind": "notebook",
-              "c1": "#13203a",
-              "c2": "#f0773a"
+              "kind": "notebook"
             },
             "testimonials": {
               "title": "Testimonials",
               "subtitle": "Kind words from brands we pack for",
               "parent": null,
-              "kind": "envelope",
-              "c1": "#f0dfc2",
-              "c2": "#dc4a12"
+              "kind": "envelope"
             },
             "blog": {
               "title": "Blog",
               "subtitle": "Guides, ideas and packaging know-how",
               "parent": null,
-              "kind": "folder",
-              "c1": "#f09a6c",
-              "c2": "#13203a"
+              "kind": "folder"
             },
             "faqs": {
               "title": "FAQs",
               "subtitle": "Quick answers about ordering and materials",
               "parent": null,
-              "kind": "tube",
-              "c1": "#e8d2b0",
-              "c2": "#13203a"
+              "kind": "tube"
             },
             "contact": {
               "title": "Contact Us",
               "subtitle": "Talk to a packaging expert",
               "parent": null,
-              "kind": "envelope",
-              "c1": "#f0dfc2",
-              "c2": "#dc4a12"
+              "kind": "envelope"
             },
             "privacyPolicy": {
               "title": "Privacy Policy",
               "subtitle": "How we handle your information",
               "parent": null,
-              "kind": "folder",
-              "c1": "#c89a62",
-              "c2": "#13203a"
+              "kind": "folder"
             },
             "termsConditions": {
               "title": "Terms & Conditions",
               "subtitle": "The rules of working together",
               "parent": null,
-              "kind": "folder",
-              "c1": "#c89a62",
-              "c2": "#13203a"
+              "kind": "folder"
             },
             "sitemap2": {
               "title": "Sitemap",
               "subtitle": "Every page on one list",
               "parent": null,
-              "kind": "folder",
-              "c1": "#c89a62",
-              "c2": "#13203a"
+              "kind": "folder"
             },
             "thankyou": {
               "title": "Thank You",
               "subtitle": "We have your message",
               "parent": null,
-              "kind": "gift-box",
-              "c1": "#2c4276",
-              "c2": "#f0773a"
+              "kind": "gift-box"
             },
             "productDetail": {
               "title": "Product",
@@ -644,9 +596,7 @@
                 "label": "Packaging",
                 "href": "/packaging"
               },
-              "kind": "shipping-box",
-              "c1": "#c89a62",
-              "c2": "#dc4a12"
+              "kind": "shipping-box"
             },
             "serviceDetail": {
               "title": "Service",
@@ -655,9 +605,7 @@
                 "label": "Services",
                 "href": "/service"
               },
-              "kind": "pizza-box",
-              "c1": "#c89a62",
-              "c2": "#b83b0a"
+              "kind": "pizza-box"
             },
             "blogDetail": {
               "title": "Blog",
@@ -666,9 +614,7 @@
                 "label": "Blog",
                 "href": "/blog"
               },
-              "kind": "folder",
-              "c1": "#f09a6c",
-              "c2": "#13203a"
+              "kind": "folder"
             }
           }
         }
@@ -977,8 +923,6 @@
                 "highlight": "get noticed",
                 "text": "Corrugated, rigid and kraft packaging made to your exact size, with free dielines and samples in 24 hours.",
                 "kind": "shipping-box",
-                "c1": "#c89a62",
-                "c2": "#dc4a12",
                 "bg": "from-[#dc4a12] via-[#f26b2e] to-[#f0773a]",
                 "chips": [
                   "100% recyclable",
@@ -995,8 +939,6 @@
                 "highlight": "performs",
                 "text": "Kraft rolls, copier paper, notebooks and envelopes, with bulk pricing and fast, reliable supply.",
                 "kind": "paper-roll",
-                "c1": "#c89a62",
-                "c2": "#13203a",
                 "bg": "from-[#2c4276] via-[#3a548f] to-[#6f86b8]",
                 "chips": [
                   "FSC® options",
@@ -1013,8 +955,6 @@
                 "highlight": "without the extra cost",
                 "text": "Kraft bags, paper mailers and compostable cups that look better and recycle easily.",
                 "kind": "paper-bag",
-                "c1": "#c89a62",
-                "c2": "#2c4276",
                 "bg": "from-[#1d2f55] via-[#2c4276] to-[#6f86b8]",
                 "chips": [
                   "Water-based inks",
@@ -1258,8 +1198,6 @@
                 "icon": "Ruler",
                 "tone": "sky",
                 "kind": "shipping-box",
-                "c1": "#c89a62",
-                "c2": "#dc4a12",
                 "short": "Dielines, fit and strength engineered around your product.",
                 "description": [
                   "Great packaging starts with structure. Our designers draw the dieline around your exact product, test the fit on CAD and build a white sample, so the box protects what's inside with the least material.",
@@ -1284,8 +1222,6 @@
                 "icon": "Printer",
                 "tone": "peach",
                 "kind": "mailer",
-                "c1": "#d9b078",
-                "c2": "#13203a",
                 "short": "Flexo, offset, digital and gravure, matched to your run.",
                 "description": [
                   "Six-colour offset for volume, digital for short runs, flexo for corrugated and gravure for pouches, all colour-matched to your brand Pantone.",
@@ -1310,8 +1246,6 @@
                 "icon": "Sparkles",
                 "tone": "lilac",
                 "kind": "gift-box",
-                "c1": "#2c4276",
-                "c2": "#f0773a",
                 "short": "Foil, emboss, spot UV and lamination that make it feel premium.",
                 "description": [
                   "The finish is what a customer feels first. Hot-foil in gold, silver or holographic, embossing, deboss, spot UV, soft-touch lamination and more.",
@@ -1336,8 +1270,6 @@
                 "icon": "PackageOpen",
                 "tone": "butter",
                 "kind": "pizza-box",
-                "c1": "#c89a62",
-                "c2": "#b83b0a",
                 "short": "Hold your pack in 48 hours, before you commit to a run.",
                 "description": [
                   "Test fit, feel and finish before production. Plain white samples in 24 hours, printed digital prototypes in 48 hours and pre-production samples on the real board.",
@@ -1362,8 +1294,6 @@
                 "icon": "Truck",
                 "tone": "mint",
                 "kind": "box-stack",
-                "c1": "#c89a62",
-                "c2": "#2c4276",
                 "short": "We store your packs and ship them when you need them.",
                 "description": [
                   "Order big, get the best price, and let us hold the stock. Our Vapi and Bengaluru warehouses store your packaging and release it in batches, on your schedule.",
@@ -1388,8 +1318,6 @@
                 "icon": "Recycle",
                 "tone": "rose",
                 "kind": "paper-bag",
-                "c1": "#c89a62",
-                "c2": "#2c4276",
                 "short": "FSC® board, recycled liners and plastic-free swaps.",
                 "description": [
                   "We help you move away from plastic and over-packaging: FSC®-certified board, recycled liners, water-based coatings and right-sized structures.",
@@ -1431,8 +1359,6 @@
                 "category": "Packaging",
                 "sub": "Boxes",
                 "kind": "shipping-box",
-                "c1": "#c89a62",
-                "c2": "#dc4a12",
                 "tone": "peach",
                 "icon": "Box",
                 "short": "3, 5 and 7-ply corrugated cartons cut to your exact size.",
@@ -1481,8 +1407,6 @@
                 "category": "Packaging",
                 "sub": "Boxes",
                 "kind": "mailer",
-                "c1": "#d9b078",
-                "c2": "#13203a",
                 "tone": "sky",
                 "icon": "PackageOpen",
                 "short": "Tuck-top mailers that make unboxing a brand moment.",
@@ -1530,8 +1454,6 @@
                 "category": "Packaging",
                 "sub": "Boxes",
                 "kind": "gift-box",
-                "c1": "#2c4276",
-                "c2": "#f0773a",
                 "tone": "lilac",
                 "icon": "Gift",
                 "short": "Luxury lift-off lid boxes wrapped in art paper.",
@@ -1580,8 +1502,6 @@
                 "category": "Packaging",
                 "sub": "Food",
                 "kind": "pizza-box",
-                "c1": "#c89a62",
-                "c2": "#b83b0a",
                 "tone": "butter",
                 "icon": "Pizza",
                 "short": "Grease-resistant, food-safe boxes that stay crisp.",
@@ -1629,8 +1549,6 @@
                 "category": "Packaging",
                 "sub": "Bags & Pouches",
                 "kind": "paper-bag",
-                "c1": "#c89a62",
-                "c2": "#2c4276",
                 "tone": "mint",
                 "icon": "ShoppingBag",
                 "short": "Sturdy, plastic-free carry bags with twisted-paper handles.",
@@ -1679,8 +1597,6 @@
                 "category": "Packaging",
                 "sub": "Bags & Pouches",
                 "kind": "pouch",
-                "c1": "#f26b2e",
-                "c2": "#ffffff",
                 "tone": "rose",
                 "icon": "Cookie",
                 "short": "Resealable pouches with window, zip and tear-notch.",
@@ -1729,8 +1645,6 @@
                 "category": "Packaging",
                 "sub": "Industrial",
                 "kind": "tube",
-                "c1": "#e8d2b0",
-                "c2": "#13203a",
                 "tone": "kraft",
                 "icon": "ScrollText",
                 "short": "Round tubes for posters, tea, candles and cosmetics.",
@@ -1778,8 +1692,6 @@
                 "category": "Packaging",
                 "sub": "Industrial",
                 "kind": "stickers",
-                "c1": "#dc4a12",
-                "c2": "#2c4276",
                 "tone": "butter",
                 "icon": "Tag",
                 "short": "Roll labels, die-cut stickers and tamper seals.",
@@ -1828,8 +1740,6 @@
                 "category": "Packaging",
                 "sub": "Food",
                 "kind": "cup",
-                "c1": "#f6efe2",
-                "c2": "#dc4a12",
                 "tone": "peach",
                 "icon": "Coffee",
                 "short": "Single and double-wall cups with printed sleeves.",
@@ -1877,8 +1787,6 @@
                 "category": "Packaging",
                 "sub": "Food",
                 "kind": "carton",
-                "c1": "#8fa0c8",
-                "c2": "#13203a",
                 "tone": "sky",
                 "icon": "Utensils",
                 "short": "Gable-top and brick cartons for liquids and dry food.",
@@ -1926,8 +1834,6 @@
                 "category": "Packaging",
                 "sub": "Industrial",
                 "kind": "box-stack",
-                "c1": "#c89a62",
-                "c2": "#dc4a12",
                 "tone": "peach",
                 "icon": "Boxes",
                 "short": "Palletised cartons built for export and warehousing.",
@@ -1975,8 +1881,6 @@
                 "category": "Paper",
                 "sub": "Craft & Stationery",
                 "kind": "paper-roll",
-                "c1": "#c89a62",
-                "c2": "#13203a",
                 "tone": "kraft",
                 "icon": "ScrollText",
                 "short": "Natural and bleached kraft in rolls and sheets.",
@@ -2024,8 +1928,6 @@
                 "category": "Paper",
                 "sub": "Office & Print",
                 "kind": "ream",
-                "c1": "#2c4276",
-                "c2": "#dc4a12",
                 "tone": "sky",
                 "icon": "FileText",
                 "short": "A4 and A3 copier paper, 70 to 100 gsm, jam-free.",
@@ -2073,8 +1975,6 @@
                 "category": "Paper",
                 "sub": "Craft & Stationery",
                 "kind": "notebook",
-                "c1": "#13203a",
-                "c2": "#f0773a",
                 "tone": "lilac",
                 "icon": "BookOpen",
                 "short": "Spiral, hardcover and stitched notebooks with your branding.",
@@ -2123,8 +2023,6 @@
                 "category": "Paper",
                 "sub": "Craft & Stationery",
                 "kind": "envelope",
-                "c1": "#f0dfc2",
-                "c2": "#dc4a12",
                 "tone": "butter",
                 "icon": "Mail",
                 "short": "Kraft, window and padded envelopes in every size.",
@@ -2173,8 +2071,6 @@
                 "category": "Paper",
                 "sub": "Office & Print",
                 "kind": "folder",
-                "c1": "#2c4276",
-                "c2": "#f0773a",
                 "tone": "mint",
                 "icon": "FileText",
                 "short": "Folded leaflets, saddle-stitched and perfect-bound catalogues.",
@@ -2223,8 +2119,6 @@
                 "category": "Paper",
                 "sub": "Office & Print",
                 "kind": "ream",
-                "c1": "#f09a6c",
-                "c2": "#13203a",
                 "tone": "rose",
                 "icon": "Sparkles",
                 "short": "Textured, metallic and coloured paper for premium work.",
@@ -2273,8 +2167,6 @@
                 "category": "Packaging",
                 "sub": "Bags & Pouches",
                 "kind": "paper-bag",
-                "c1": "#b83b0a",
-                "c2": "#ffffff",
                 "tone": "rose",
                 "icon": "Gift",
                 "short": "Premium laminated gift bags with ribbon handles for retail and gifting.",
@@ -2396,8 +2288,6 @@
                 "tone": "kraft",
                 "icon": "Leaf",
                 "kind": "paper-roll",
-                "c1": "#c89a62",
-                "c2": "#13203a",
                 "desc": "Strong, natural brown board from virgin or recycled fibre. The classic eco choice.",
                 "strength": 4,
                 "print": 3,
@@ -2409,8 +2299,6 @@
                 "tone": "peach",
                 "icon": "Layers",
                 "kind": "shipping-box",
-                "c1": "#c89a62",
-                "c2": "#dc4a12",
                 "desc": "Fluted layers that cushion and stack. Pick E flute for print, C flute for strength.",
                 "strength": 5,
                 "print": 3,
@@ -2422,8 +2310,6 @@
                 "tone": "lilac",
                 "icon": "Gem",
                 "kind": "gift-box",
-                "c1": "#2c4276",
-                "c2": "#f0773a",
                 "desc": "Dense 1.5–3 mm board wrapped in art paper for a heavy, premium feel.",
                 "strength": 5,
                 "print": 5,
@@ -2435,8 +2321,6 @@
                 "tone": "sky",
                 "icon": "Package",
                 "kind": "carton",
-                "c1": "#8fa0c8",
-                "c2": "#13203a",
                 "desc": "Bright white, smooth board with superb print and food-safe purity.",
                 "strength": 3,
                 "print": 5,
@@ -2448,8 +2332,6 @@
                 "tone": "rose",
                 "icon": "Palette",
                 "kind": "folder",
-                "c1": "#f09a6c",
-                "c2": "#13203a",
                 "desc": "Coated paper in gloss or matte for brochures, catalogues and labels.",
                 "strength": 2,
                 "print": 5,
@@ -2461,8 +2343,6 @@
                 "tone": "mint",
                 "icon": "Recycle",
                 "kind": "ream",
-                "c1": "#2c4276",
-                "c2": "#f0773a",
                 "desc": "Post-consumer fibre paper with a natural, earthy look and a low footprint.",
                 "strength": 3,
                 "print": 3,
@@ -2474,8 +2354,6 @@
                 "tone": "butter",
                 "icon": "Droplets",
                 "kind": "pizza-box",
-                "c1": "#c89a62",
-                "c2": "#b83b0a",
                 "desc": "Oil and moisture-resistant paper for burgers, bakery and snacks.",
                 "strength": 2,
                 "print": 3,
@@ -2487,8 +2365,6 @@
                 "tone": "lilac",
                 "icon": "Sparkles",
                 "kind": "envelope",
-                "c1": "#f0dfc2",
-                "c2": "#dc4a12",
                 "desc": "Linen, laid, metallic and pearlescent stocks to set your brand apart.",
                 "strength": 2,
                 "print": 4,
@@ -2512,8 +2388,6 @@
                 "icon": "ShoppingBag",
                 "tone": "peach",
                 "kind": "mailer",
-                "c1": "#d9b078",
-                "c2": "#13203a",
                 "text": "Mailer boxes, tamper-proof bags and branded tissue."
               },
               {
@@ -2521,8 +2395,6 @@
                 "icon": "Cake",
                 "tone": "butter",
                 "kind": "pizza-box",
-                "c1": "#c89a62",
-                "c2": "#b83b0a",
                 "text": "Food-safe boxes, cups, cartons and greaseproof wraps."
               },
               {
@@ -2530,8 +2402,6 @@
                 "icon": "Sparkles",
                 "tone": "rose",
                 "kind": "gift-box",
-                "c1": "#f09a6c",
-                "c2": "#f0773a",
                 "text": "Foiled folding cartons, rigid sets and sample sleeves."
               },
               {
@@ -2539,8 +2409,6 @@
                 "icon": "Shirt",
                 "tone": "lilac",
                 "kind": "paper-bag",
-                "c1": "#8fa0c8",
-                "c2": "#13203a",
                 "text": "Shirt boxes, hang-tags, shopping bags and tissue."
               },
               {
@@ -2548,8 +2416,6 @@
                 "icon": "Pill",
                 "tone": "sky",
                 "kind": "carton",
-                "c1": "#8fa0c8",
-                "c2": "#13203a",
                 "text": "GMP-grade cartons, leaflets and tamper-evident seals."
               },
               {
@@ -2557,8 +2423,6 @@
                 "icon": "Smartphone",
                 "tone": "mint",
                 "kind": "shipping-box",
-                "c1": "#c89a62",
-                "c2": "#2c4276",
                 "text": "Anti-static inserts, rigid boxes and protective mailers."
               },
               {
@@ -2566,8 +2430,6 @@
                 "icon": "Gift",
                 "tone": "peach",
                 "kind": "gift-box",
-                "c1": "#2c4276",
-                "c2": "#f0773a",
                 "text": "Magnetic boxes, hampers, ribbons and hot-foil cards."
               },
               {
@@ -2575,8 +2437,6 @@
                 "icon": "BookOpen",
                 "tone": "kraft",
                 "kind": "notebook",
-                "c1": "#13203a",
-                "c2": "#f0773a",
                 "text": "Notebooks, books, brochures and exam stationery."
               }
             ]
@@ -2660,8 +2520,6 @@
                 "brand": "Bloom Skincare",
                 "industry": "Cosmetics",
                 "kind": "gift-box",
-                "c1": "#f09a6c",
-                "c2": "#f0773a",
                 "tone": "rose",
                 "title": "Unboxing that lifted repeat orders by 31%",
                 "challenge": "A D2C skincare brand shipped in plain brown cartons and had no unboxing identity.",
@@ -2686,8 +2544,6 @@
                 "brand": "Brewhouse Coffee",
                 "industry": "Food & Beverage",
                 "kind": "cup",
-                "c1": "#f6efe2",
-                "c2": "#dc4a12",
                 "tone": "peach",
                 "title": "5 lakh compostable cups for a 40-outlet chain",
                 "challenge": "The chain wanted to drop plastic-lined cups without raising per-cup cost.",
@@ -2712,8 +2568,6 @@
                 "brand": "Kisan Grains",
                 "industry": "Food",
                 "kind": "pouch",
-                "c1": "#2c4276",
-                "c2": "#f0773a",
                 "tone": "mint",
                 "title": "Stand-up pouches that doubled shelf visibility",
                 "challenge": "Unbranded sacks made premium rice and pulses look like commodities.",
@@ -2738,8 +2592,6 @@
                 "brand": "SwiftCart",
                 "industry": "E-commerce",
                 "kind": "shipping-box",
-                "c1": "#c89a62",
-                "c2": "#dc4a12",
                 "tone": "sky",
                 "title": "Right-sized cartons cut shipping cost by 14%",
                 "challenge": "Oversized boxes and void fill were inflating freight and returns.",
@@ -2782,96 +2634,72 @@
                 "title": "Corrugated mailers",
                 "category": "Boxes",
                 "kind": "mailer",
-                "c1": "#d9b078",
-                "c2": "#13203a",
                 "tone": "sky"
               },
               {
                 "title": "Rigid gift set",
                 "category": "Boxes",
                 "kind": "gift-box",
-                "c1": "#2c4276",
-                "c2": "#f0773a",
                 "tone": "lilac"
               },
               {
                 "title": "Kraft carry bags",
                 "category": "Bags & Labels",
                 "kind": "paper-bag",
-                "c1": "#c89a62",
-                "c2": "#2c4276",
                 "tone": "mint"
               },
               {
                 "title": "Spice pouches",
                 "category": "Bags & Labels",
                 "kind": "pouch",
-                "c1": "#f26b2e",
-                "c2": "#ffffff",
                 "tone": "rose"
               },
               {
                 "title": "Premium notebooks",
                 "category": "Paper",
                 "kind": "notebook",
-                "c1": "#13203a",
-                "c2": "#f0773a",
                 "tone": "lilac"
               },
               {
                 "title": "Roll labels",
                 "category": "Bags & Labels",
                 "kind": "stickers",
-                "c1": "#dc4a12",
-                "c2": "#2c4276",
                 "tone": "butter"
               },
               {
                 "title": "Café cups",
                 "category": "Food",
                 "kind": "cup",
-                "c1": "#f6efe2",
-                "c2": "#dc4a12",
                 "tone": "peach"
               },
               {
                 "title": "Poster tubes",
                 "category": "Boxes",
                 "kind": "tube",
-                "c1": "#e8d2b0",
-                "c2": "#13203a",
                 "tone": "kraft"
               },
               {
                 "title": "Kraft rolls",
                 "category": "Paper",
                 "kind": "paper-roll",
-                "c1": "#c89a62",
-                "c2": "#13203a",
                 "tone": "kraft"
               },
               {
                 "title": "Pizza boxes",
                 "category": "Food",
                 "kind": "pizza-box",
-                "c1": "#c89a62",
-                "c2": "#b83b0a",
                 "tone": "butter"
               },
               {
                 "title": "Brochure sets",
                 "category": "Paper",
                 "kind": "folder",
-                "c1": "#2c4276",
-                "c2": "#f0773a",
                 "tone": "mint"
               },
               {
                 "title": "Beverage cartons",
                 "category": "Food",
                 "kind": "carton",
-                "c1": "#8fa0c8",
-                "c2": "#13203a",
                 "tone": "sky"
               }
             ]
@@ -3086,8 +2914,6 @@
                 "date": "2026-05-14",
                 "read": "6 min",
                 "kind": "shipping-box",
-                "c1": "#c89a62",
-                "c2": "#dc4a12",
                 "tone": "peach",
                 "excerpt": "E, B or C? A quick guide to flute profiles, strength and print quality.",
                 "author": "Meera Nair",
@@ -3126,8 +2952,6 @@
                 "date": "2026-04-22",
                 "read": "5 min",
                 "kind": "paper-bag",
-                "c1": "#c89a62",
-                "c2": "#2c4276",
                 "tone": "mint",
                 "excerpt": "Small changes that remove plastic without raising your per-unit cost.",
                 "author": "Sana Khan",
@@ -3161,8 +2985,6 @@
                 "date": "2026-03-30",
                 "read": "7 min",
                 "kind": "gift-box",
-                "c1": "#2c4276",
-                "c2": "#f0773a",
                 "tone": "lilac",
                 "excerpt": "Colour, texture and the 10-second reveal: how to design a box people film.",
                 "author": "Ananya Iyer",
@@ -3201,8 +3023,6 @@
                 "date": "2026-03-08",
                 "read": "5 min",
                 "kind": "box-stack",
-                "c1": "#c89a62",
-                "c2": "#dc4a12",
                 "tone": "sky",
                 "excerpt": "Shipping air is expensive. Here is how to audit your box sizes.",
                 "author": "Karan Mehta",
@@ -3236,8 +3056,6 @@
                 "date": "2026-02-17",
                 "read": "4 min",
                 "kind": "ream",
-                "c1": "#2c4276",
-                "c2": "#f0773a",
                 "tone": "mint",
                 "excerpt": "What the FSC® logo really means, and how to put it on your packaging.",
                 "author": "Sana Khan",
@@ -3267,8 +3085,6 @@
                 "date": "2026-01-29",
                 "read": "4 min",
                 "kind": "stickers",
-                "c1": "#dc4a12",
-                "c2": "#2c4276",
                 "tone": "butter",
                 "excerpt": "A simple way to decide between roll and sheet labels for your product.",
                 "author": "Arjun Shah",
@@ -3298,8 +3114,6 @@
                 "date": "2025-12-10",
                 "read": "5 min",
                 "kind": "paper-roll",
-                "c1": "#c89a62",
-                "c2": "#2c4276",
                 "tone": "mint",
                 "excerpt": "Strength, look and cost compared, so you can pick the greener paper without guessing.",
                 "author": "Sana Khan",
@@ -3329,8 +3143,6 @@
                 "date": "2025-11-18",
                 "read": "5 min",
                 "kind": "folder",
-                "c1": "#13203a",
-                "c2": "#f0773a",
                 "tone": "lilac",
                 "excerpt": "Three premium finishes explained in plain words, with when each one is worth paying for.",
                 "author": "Ananya Iyer",
@@ -3360,8 +3172,6 @@
                 "date": "2025-10-26",
                 "read": "4 min",
                 "kind": "envelope",
-                "c1": "#c89a62",
-                "c2": "#ffffff",
                 "tone": "rose",
                 "excerpt": "Natural kraft and clean white send very different signals. Here is how to choose.",
                 "author": "Karan Mehta",

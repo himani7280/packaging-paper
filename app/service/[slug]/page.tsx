@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import PageRenderer from "@/components/PageRenderer";
-import { content, getService } from "@/lib/content";
+import { content, getService } from "@/data/site";
 
 export const generateStaticParams = () => content.services.items.map((s) => ({ slug: s.slug }));
 
@@ -14,5 +14,5 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const { slug } = await params;
   const s = getService(slug);
   if (!s) notFound();
-  return <PageRenderer page="serviceDetail" slug={slug} heroOverride={{ title: s.title, subtitle: s.short, kind: s.kind, c1: s.c1, c2: s.c2 }} />;
+  return <PageRenderer page="serviceDetail" slug={slug} heroOverride={{ title: s.title, subtitle: s.short, kind: s.kind }} />;
 }

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight, Check } from "lucide-react";
-import { content, getService } from "@/lib/content";
+import { content, getService } from "@/data/site";
 import { Art, type ArtKind } from "@/components/ui/Art";
 import { Photo } from "@/components/ui/Photo";
 import { Icon } from "@/components/ui/Icon";

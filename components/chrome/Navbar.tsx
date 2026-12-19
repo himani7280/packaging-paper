@@ -7,7 +7,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ChevronDown, Menu, Phone, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useScrolled } from "./useScrolled";
-import { chrome } from "@/lib/content";
+import { chrome } from "@/data/site";
 import { Button } from "@/components/ui/Button";
 
 type Item = { label: string; href: string; children?: { label: string; href: string; text: string }[] };

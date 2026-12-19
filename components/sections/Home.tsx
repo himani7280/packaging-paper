@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { content } from "@/lib/content";
-import { toneClass } from "@/lib/tones";
+import { content, toneClass, twoLines } from "@/data/site";
 import { Loop } from "@/components/ui/Loop";
 import { Photo } from "@/components/ui/Photo";
 import { Icon } from "@/components/ui/Icon";
@@ -9,7 +8,6 @@ import { Button } from "@/components/ui/Button";
 import { CountUp } from "@/components/ui/CountUp";
 import { SectionHead } from "@/components/ui/Heading";
 import { Reveal, Stagger, StaggerItem } from "@/components/ui/Reveal";
-import { twoLines } from "@/lib/text";
 
 export function CategoryDuo() {
   const d = content.duo;

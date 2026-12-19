@@ -3,7 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, Expand, X } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
-import { content } from "@/lib/content";
+import { content } from "@/data/site";
 import { Photo } from "@/components/ui/Photo";
 import { SectionHead } from "@/components/ui/Heading";
 import { FilterBar } from "@/components/ui/FilterBar";

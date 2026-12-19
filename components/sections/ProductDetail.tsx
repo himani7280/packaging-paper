@@ -1,12 +1,10 @@
 import { Check } from "lucide-react";
-import { content, getProduct } from "@/lib/content";
+import { content, getProduct, toneClass, twoLines } from "@/data/site";
 import { Photo } from "@/components/ui/Photo";
 import { Icon } from "@/components/ui/Icon";
 import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { ProductCard } from "./Catalog";
-import { toneClass } from "@/lib/tones";
-import { twoLines } from "@/lib/text";
 
 const p = content.products;
 

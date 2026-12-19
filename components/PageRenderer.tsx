@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { ComponentType } from "react";
 import PageHero from "@/components/chrome/PageHero";
-import { heroes, pageTemplates, type HeroData } from "@/lib/content";
+import { heroes, pageTemplates, type HeroData } from "@/data/site";
 
 import HomeHero from "./sections/HomeHero";
 import { CategoryDuo, About, Stats } from "./sections/Home";

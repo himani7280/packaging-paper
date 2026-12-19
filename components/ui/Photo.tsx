@@ -1,5 +1,5 @@
 import { Img } from "@/components/ui/Img";
-import { photoSrc } from "@/lib/photos";
+import { photoSrc } from "@/data/site";
 
 type Props = { kind: string; id: string; alt: string; className?: string; sizes?: string; priority?: boolean };
 

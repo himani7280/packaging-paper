@@ -4,7 +4,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, Clock } from "lucide-react";
 import { useState } from "react";
-import { content, formatDate } from "@/lib/content";
+import { content, formatDate } from "@/data/site";
 import { Photo } from "@/components/ui/Photo";
 import { SectionHead } from "@/components/ui/Heading";
 import { FilterBar } from "@/components/ui/FilterBar";

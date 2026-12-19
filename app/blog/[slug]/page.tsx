@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import PageRenderer from "@/components/PageRenderer";
-import { content, getPost } from "@/lib/content";
+import { content, getPost } from "@/data/site";
 
 export const generateStaticParams = () => content.blog.items.map((p) => ({ slug: p.slug }));
 
@@ -14,5 +14,5 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const { slug } = await params;
   const p = getPost(slug);
   if (!p) notFound();
-  return <PageRenderer page="blogDetail" slug={slug} heroOverride={{ title: p.title, subtitle: p.excerpt, kind: p.kind, c1: p.c1, c2: p.c2 }} />;
+  return <PageRenderer page="blogDetail" slug={slug} heroOverride={{ title: p.title, subtitle: p.excerpt, kind: p.kind }} />;
 }

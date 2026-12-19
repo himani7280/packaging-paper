@@ -3,7 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { Phone, Sparkles } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
-import { content } from "@/lib/content";
+import { content } from "@/data/site";
 import { Photo } from "@/components/ui/Photo";
 import { Button } from "@/components/ui/Button";
 import { CountUp } from "@/components/ui/CountUp";
@@ -20,7 +20,7 @@ export default function HomeHero() {
 
   return (
     <>
-    <section className="bg-[image:radial-gradient(70%_60%_at_90%_0%,rgba(220,74,18,.28),transparent_60%),radial-gradient(60%_60%_at_0%_100%,rgba(111,134,184,.25),transparent_60%),linear-gradient(160deg,#1d2f55_0%,#13203a_60%,#0d172b_100%)] relative isolate overflow-hidden text-white lg:h-[100svh] lg:min-h-[600px]">
+    <section className="bg-[image:radial-gradient(70%_60%_at_90%_0%,rgba(220,74,18,.28),transparent_60%),radial-gradient(60%_60%_at_0%_100%,rgba(111,134,184,.25),transparent_60%),linear-gradient(160deg,#1d2f55_0%,#13203a_60%,#0d172b_100%)] relative isolate overflow-hidden text-white lg:flex lg:min-h-[620px] lg:items-stretch">
       <div aria-hidden className="bg-[image:radial-gradient(rgba(255,255,255,.18)_1.4px,transparent_1.4px)] bg-[size:18px_18px] absolute inset-0 -z-10 opacity-30" />
       <div aria-hidden className="absolute -left-24 bottom-0 -z-10 h-72 w-72 rounded-full bg-[#dc4a12]/25 blur-3xl" />
 
@@ -41,7 +41,7 @@ export default function HomeHero() {
         </AnimatePresence>
       </div>
 
-      <div className="mx-auto w-full max-w-[1360px] px-4 sm:px-6 lg:px-8 relative z-10 py-8 sm:py-10 lg:flex lg:h-full lg:items-center lg:py-0 lg:pt-44">
+      <div className="mx-auto w-full max-w-[1360px] px-4 sm:px-6 lg:px-8 relative z-10 py-8 sm:py-10 lg:flex lg:items-center lg:py-0 lg:pb-12 lg:pt-44">
         <div className="lg:w-[46%]">
           <AnimatePresence mode="wait">
             <motion.div key={cur} initial={{ opacity: 0, x: -30 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: 30 }} transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}>

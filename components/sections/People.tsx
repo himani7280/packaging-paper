@@ -1,4 +1,4 @@
-import { content } from "@/lib/content";
+import { content } from "@/data/site";
 import { Img } from "@/components/ui/Img";
 import { SectionHead } from "@/components/ui/Heading";
 import { Stagger, StaggerItem } from "@/components/ui/Reveal";

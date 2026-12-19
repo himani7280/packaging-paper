@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { content } from "@/lib/content";
+import { content } from "@/data/site";
 import { Button } from "@/components/ui/Button";
 import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";

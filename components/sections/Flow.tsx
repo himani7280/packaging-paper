@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-import { content } from "@/lib/content";
+import { content } from "@/data/site";
 import { Icon } from "@/components/ui/Icon";
 import { Button } from "@/components/ui/Button";
 import { SectionHead } from "@/components/ui/Heading";

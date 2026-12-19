@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-import { content } from "@/lib/content";
+import { content, twoLines } from "@/data/site";
 import { Art, type ArtKind } from "@/components/ui/Art";
 import { Photo } from "@/components/ui/Photo";
 import { Icon } from "@/components/ui/Icon";
@@ -7,7 +7,6 @@ import { Button } from "@/components/ui/Button";
 import { CountUp } from "@/components/ui/CountUp";
 import { SectionHead } from "@/components/ui/Heading";
 import { Reveal, Stagger, StaggerItem } from "@/components/ui/Reveal";
-import { twoLines } from "@/lib/text";
 
 const T: Record<string, string> = { sky: "bg-[#e4e9f3]", peach: "bg-[#ffe5d6]", mint: "bg-[#edf0f7]", butter: "bg-[#fff0e6]", lilac: "bg-[#dfe5f1]", rose: "bg-[#ffdcc9]", kraft: "bg-[#f0dfc2]" };
 

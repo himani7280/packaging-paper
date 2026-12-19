@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
-import { chrome } from "@/lib/content";
+import { chrome } from "@/data/site";
 import { Icon } from "@/components/ui/Icon";
 import { Art } from "@/components/ui/Art";
 import { Social } from "./Social";

@@ -4,12 +4,11 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { useState } from "react";
-import { content, type Product } from "@/lib/content";
+import { content, type Product, toneClass } from "@/data/site";
 import { Photo } from "@/components/ui/Photo";
 import { Button } from "@/components/ui/Button";
 import { SectionHead } from "@/components/ui/Heading";
 import { Reveal } from "@/components/ui/Reveal";
-import { toneClass } from "@/lib/tones";
 import { FilterBar } from "@/components/ui/FilterBar";
 
 const p = content.products;
